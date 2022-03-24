@@ -1,5 +1,4 @@
-# Multi-omics reveal the lifestyle of the acidophilic, mineral-oxidizing model species
-# Leptospirillum ferriphilumT
+# Multi-omics reveal the lifestyle of the acidophilic, mineral-oxidizing model species Leptospirillum ferriphilumT
 
 The main analyses included in this study are:
 ● De novo assembly of long reads obtained using PacBio sequencing.
