@@ -39,9 +39,10 @@ Mass spectrometry was performed and recorded using a software called Xcalibur an
 The projectplan specifies the event from the 29th of march til the 18th of may, which is the last day of the project. Changes to the current plan may occur at a later state.
 Schedules of project plan is available.
 ![2022 03 28_schedule_GA_tasks](https://user-images.githubusercontent.com/98015150/160368293-5dde8b6f-8c4d-4e0d-bef3-6716e8947795.jpg)
+Table 1. Tasks to be performed with time-consuming tasks specified.
 
 ![2022 03 28_schedule_GA_week](https://user-images.githubusercontent.com/98015150/160368421-009c211d-dc96-466b-8df3-a0f73c6a58fa.jpg)
-
+Table 2. Weekly planer for the project.
 # Data
 I will be storing large amounts of data both DNA and RNA type and for several Leptospirillum ferriphilum species. My aim is to store it as csv files and fasta format to have common grounds of the data that I am using, also FASTQC is a handy text format when checking quality and using the software that I have decided to use. This may take up a large storage space and therefor I use Uppmax, linux to store the data and perform my analysis.
 SRA accession number is NZ_JPGK00000000.1
