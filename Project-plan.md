@@ -46,7 +46,8 @@ Table 2. Weekly planer for the project.
 # Data
 I will be storing large amounts of data both DNA and RNA type and for several Leptospirillum ferriphilum species. My aim is to store it as csv files and fasta format to have common grounds of the data that I am using, also FASTQC is a handy text format when checking quality and using the software that I have decided to use. This may take up a large storage space and therefor I use Uppmax, linux to store the data and perform my analysis.
 SRA accession number is NZ_JPGK00000000.1
-![2022 03 28_GA_toolflow](https://user-images.githubusercontent.com/98015150/160442223-af5be49f-8c42-4303-b3ac-32b716019645.jpg)
+![2022 03 29_workflow_GA](https://user-images.githubusercontent.com/98015150/160579553-f023122d-35aa-4b98-8e53-049de035947c.jpg)
+Figure 1. Worklfolw of how data flows through the process
 
 # Further analysis
 In the time frame I have put aside some time for further analysis which are not required to pass the course. Therefore, rearrangement of the project plan may be needed at a late
