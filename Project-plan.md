@@ -56,6 +56,14 @@ Table 2. Weekly planer for the project.
 I will be storing large amounts of data both DNA and RNA type and for several Leptospirillum ferriphilum species. My aim is to store it as csv files and fasta format to have common grounds of the data that I am using, also FASTQC is a handy text format when checking quality and using the software that I have decided to use. This may take up a large storage space and therefor I use Uppmax, linux to store the data and perform my analysis.
 SRA accession number is NZ_JPGK00000000.1
 
+## Data organization
+
+The different data types are stored in different folders for raw DNA, reference, raw RNA and trimmed RNA data. All are is fasta.qz format and fastq exept for thhe reference genom which is in fasta format. The fastq has quality measures in the files. The reference genome is a nucleotide sequence of L ferrilium and i linear DNA with the Genbank ID: OBMB01000001.1
+
+In folder DNA_raw_data there are six files
+In folder reference there are one file containing the reference genome.
+In folder RNA_raw_data there are ten files , 5 times 2 of each identifier called *_1 and *_2.
+In folder RNA_trimmed there are 40 files which has are preprocessed already.
 
 # Further analysis
 In the time frame I have put aside some time for further analysis which are not required to pass the course. Therefore, rearrangement of the project plan may be needed at a late
