@@ -11,9 +11,16 @@ With a complete closed genome one hope to reveal answers to questions about Lept
 4) Reads pre-processing on the RNA - trimmomatic (Output: trimmed RNA)
 5) Quality control after (input:RNA) - FastQc
 6) For annotation (input:DNA) - Prokka (used in study too)
-7) Synteny comparison (input: DNA from several species) - aligner - BWA (takes 5 h)
-8) Mapping and counting RNA seq reads (input: assemble genome DNA and trimmed RNA) - Htseq (Output: data that will be used for differential expression)
-9) Analysing differential expression (input: variables from mapping and counting RNA seq reads) - Deseq2 (R library)
+7) Synteny comparison (input: DNA from several species) - aligner - BLAST (takes 5 h)
+8) Mapping - BWA
+9) Counting RNA seq reads (input: assemble genome DNA and trimmed RNA) - Htseq (Output: data that will be used for differential expression)
+10) Analysing differential expression (input: variables from mapping and counting RNA seq reads) - Deseq2 (R library)
+
+In figure 1 below the input and output is specified for the different tasks of the project. 
+
+![2022 03 29_workflow_GA](https://user-images.githubusercontent.com/98015150/160579553-f023122d-35aa-4b98-8e53-049de035947c.jpg)
+
+Figure 1. Workflow of input and output data
 
 ### Time bottlenecks
 One example of a time-consuming analysis is the genome assembly which is evaluated to take 11.5 hours, and it will therefore be conducted early in the process. Another time-consuming analysis is the synteny comparsion performed using BWA which takes about 5 hours. The mapping and counting of RNA sequence reads that is need for the differential expression takes about 8 hours using Htseq and this is considered in the time plan.
@@ -48,8 +55,7 @@ Table 2. Weekly planer for the project.
 # Data
 I will be storing large amounts of data both DNA and RNA type and for several Leptospirillum ferriphilum species. My aim is to store it as csv files and fasta format to have common grounds of the data that I am using, also FASTQC is a handy text format when checking quality and using the software that I have decided to use. This may take up a large storage space and therefor I use Uppmax, linux to store the data and perform my analysis.
 SRA accession number is NZ_JPGK00000000.1
-![2022 03 29_workflow_GA](https://user-images.githubusercontent.com/98015150/160579553-f023122d-35aa-4b98-8e53-049de035947c.jpg)
-Figure 1. Workflow of input and output data
+
 
 # Further analysis
 In the time frame I have put aside some time for further analysis which are not required to pass the course. Therefore, rearrangement of the project plan may be needed at a late
