@@ -38,7 +38,7 @@ The quality of the assembly will then be evaluated to make sure it meets the req
 # Time frame 
 The projectplan specifies the event from the 29th of march til the 18th of may, which is the last day of the project. Changes to the current plan may occur at a later state.
 Schedules of project plan is available.
-![2022 04 07_scheme](https://user-images.githubusercontent.com/98015150/162192988-f988d014-e12c-4a17-81c6-d81be00fb43f.jpg)
+![2022 04 07_GA_flow](https://user-images.githubusercontent.com/98015150/162195738-c76b3b3a-09b5-4e7d-a5f9-71a1a3b64e5c.jpg)
 
 Table 1. Tasks to be performed with time-consuming tasks specified.
 
