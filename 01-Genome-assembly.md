@@ -16,7 +16,7 @@ What information can you get from the plots and reports given by the assembler?
 
 What intermediate steps generate informative output about the assembly? 
 
-Canu performs three steps. These are correction, trimming and assembly. From correction we get information about the accuracy of the reads. Canu also performs trimming which cuts the bases which doesn’t meet the quality requirements. This gives us information about the trimmings performed. The later step is the assembly itself and the user get information such as a consensus sequence as well as it is possible to retrieve graphs of the output (Canu). 
+Canu performs three steps. These are correction, trimming and assembly. From correction we get information about the accuracy of the reads. Canu also performs trimming which cuts the bases which doesn’t meet the quality requirements. This gives us information about the trimmings performed. The later step is the assembly itself and the user get information such as a consensus sequence as well as it is possible to retrieve graphs of the output (1). 
 
 How many contigs do you expect? How many do you obtain? 
 
