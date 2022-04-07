@@ -11,8 +11,8 @@ With a complete closed genome one hope to reveal answers to questions about Lept
 4) Reads pre-processing on the RNA - trimmomatic (Output: trimmed RNA)
 5) Quality control after (input:RNA) - FastQc
 6) For annotation (input:DNA) - Prokka (used in study too)
-7) Synteny comparison (input: DNA from several species) - aligner - BLAST (takes 5 h)
-8) Mapping - BWA
+7) Synteny comparison (input: DNA from several species) - BLAST
+8) Mapping - aligner - BWA (5h)
 9) Counting RNA seq reads (input: assemble genome DNA and trimmed RNA) - Htseq (Output: data that will be used for differential expression)
 10) Analysing differential expression (input: variables from mapping and counting RNA seq reads) - Deseq2 (R library)
 
