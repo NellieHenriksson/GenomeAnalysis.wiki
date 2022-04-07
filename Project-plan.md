@@ -6,7 +6,7 @@ With a complete closed genome one hope to reveal answers to questions about Lept
 # Analysis to be performed 
 ### Stepwise outlook of analysis
 1) For genome assembly (input:DNA) - Canu software (does the quality and preprocessing as well). 11.5 h. 
-2) Assembly quality assessment (input:DNA) - MUMerplot (becuase less timeconsuming then Quast)
+2) Assembly quality assessment (input:DNA) - Quast
 3) Quality control before (input:RNA) - FastQc
 4) Reads pre-processing on the RNA - trimmomatic (Output: trimmed RNA)
 5) Quality control after (input:RNA) - FastQc
@@ -17,8 +17,8 @@ With a complete closed genome one hope to reveal answers to questions about Lept
 10) Analysing differential expression (input: variables from mapping and counting RNA seq reads) - Deseq2 (R library)
 
 In figure 1 below the input and output is specified for the different tasks of the project. 
-![2022 04 07_GA_flow](https://user-images.githubusercontent.com/98015150/162140448-2a59b1a9-f05e-407b-8419-a3eafcc4284f.jpg)
 
+![2022 04 07_GA_glow_changed](https://user-images.githubusercontent.com/98015150/162192739-f94b8aae-ee79-4062-b5cf-4253515712cc.jpg)
 
 Figure 1. Workflow of input and output data
 
