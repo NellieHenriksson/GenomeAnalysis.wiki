@@ -50,4 +50,3 @@ Can you see any letter apart from ACTG in your assembly? If so, what are those?
 
 (2) [PacBio_Hybrid_Assembly_Practical.pdf](https://github.com/NellieHenriksson/GenomeAnalysis/files/8443189/PacBio_Hybrid_Assembly_Practical.pdf)
 
-***
