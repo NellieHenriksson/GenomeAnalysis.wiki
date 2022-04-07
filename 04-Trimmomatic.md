@@ -1,1 +1,17 @@
 Used for preprocessing.
+
+## Questions
+
+How many reads have been discarded after trimming? 
+
+How can this affect your future analysis and results? 
+
+When trimming the raw reads to receive higher quality of the reads, some reads will of course be lost. This can cause that the library of reads doesn’t fully represent the gene expressions. Some reads which aren’t highly expressed will not be represented in the data and can be discarded in the believe that they were caused by noise. Discarding reads can cause that the differential expression doesn’t represent the reality. This since the counts will not represent the true values but rather the reads with quality over the specified threshold (Q20). The good things about trimming is that the quality is improved and this will be beneficial when mapping because low quality reads may map incorrectly and bias the result.  
+
+How is the quality of your data after trimming? 
+
+The quality after trimming is good because the positions with low quality has been discarded. In FastQC analysis the reads appear within the green area/yellow meaning that they meet the quality requirements. 
+
+What do the LEADING, TRAILING and SLIDINGWINDOW options do? 
+
+These options are used to specify how the trimming should be carried out. Specifying leading as an option will cut bases from the start of the read, assuming that they are below the quality threshold that is specified subsequent to leading. Trailing will do the same but from the opposite direction, meaning that trimming will start from the end of the read instead. The slidingwindow option will be caried out from the 5’ end and trim the read once the average quality of the reads covered no longer exceeds the quality threshold.  
