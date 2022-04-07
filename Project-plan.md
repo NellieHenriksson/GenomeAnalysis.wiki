@@ -48,12 +48,20 @@ SRA accession number is NZ_JPGK00000000.1
 
 ## Data organization
 
-The different data types are stored in different folders for raw DNA, reference, raw RNA and trimmed RNA data. All are is fasta.qz format and fastq exept for thhe reference genom which is in fasta format. The fastq has quality measures in the files. The reference genome is a nucleotide sequence of L ferrilium and i linear DNA with the Genbank ID: OBMB01000001.1
+In Uppmax the different data types are stored in different folders for raw DNA, reference, raw RNA and trimmed RNA data. All are is fasta.qz format and fastq exept for thhe reference genom which is in fasta format. The fastq has quality measures in the files. The reference genome is a nucleotide sequence of L ferrilium and i linear DNA with the Genbank ID: OBMB01000001.1
 
 In folder DNA_raw_data there are six files
 In folder reference there are one file containing the reference genome.
 In folder RNA_raw_data there are ten files , 5 times 2 of each identifier called *_1 and *_2.
 In folder RNA_trimmed there are 40 files which are preprocessed already.
+
+Further, in Uppmax there is a folder correspongding to each method: 
+01_genomeanalysis, 02....etx. 
+In each folder respectivly there is a readme file which explains the different objects in that directory. Each folder contains a script (ending with .sh) which is the code used for that specific analysis. The scripts are numbered in the same way as they are here in the wiki. So that the script for the 01 Genomeanalysis is marked with 01 in the scriptname. This number also corresponds to the order of which the analysis was carried out. The input and output for each analysis will be stored in differenct directories within that analysis main folder to clarify which files are output (results of analysis) and which files that were input (used for the analysis). 
+
+Of the Uppmax content, the code will be uploaded to Github.  
+
+In github there will be a directory where one can acess the code used for the whole procedure, there will also be a directory storing plots and graphs which was recieved. 
 
 # Further analysis
 In the time frame I have put aside some time for further analysis which are not required to pass the course. Further analysis would include:
