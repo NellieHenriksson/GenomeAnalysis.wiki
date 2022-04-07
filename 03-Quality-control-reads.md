@@ -8,3 +8,23 @@ ERR2036633_1_fastqc.html
 Here is an example of how it looks like when a read needs to be trimmed. This is ERR2036633_1_fastqc.html
 ![2022 04 04_fastQC_pre](https://user-images.githubusercontent.com/98015150/161485400-130ecf56-ebfc-41a9-809b-4299761bc606.jpg)
 
+## Questions
+
+What is the structure of a FASTQ file? 
+
+The text file which stores sequences and the quality scores of them. The quality scores are stored as ASCII characters. It has an identifier at the top and this is followed by the sequence itself. After this the quality scores appear. There can be several sequences in one FASTQ file. 
+
+How is the quality of the data stored in the FASTQ files? How are paired reads identified? 
+
+The quality is stored after the sequence itself. The row after the +. It is stored as ASCII characters. Each ASCII is a specific code which corresponds to a Q-score. The ASCII code can for example appear as a letter in the FASTQ file.  
+
+Paired reads can be identified if the same ID appears twice in the same file, one being the forward read and one the reverse read.  
+
+How is the quality of your data? 
+
+The raw RNA reads need trimming because they have positions which don’t meet the quality criteria. This was analysed using FastQC where some positions overlapped the red area. However, after being trimmed using trimmomatic the quality of the reads is good. 
+
+What can generate the issues you observe in your data? Can these cause any problems during subsequent analysis? 
+
+One reason that the quality drop at the end of the read, as visible in the FASTQC produced diagram is due to phasing. This is a problem especially for Illumina. Illumina processes the high quality reads first and incorporate one cell at a time. Over time some molecules may be sequenced at the same time which causes these to be out of sync, resulting in a reduced signal as well as quality score. In other words, the molecules sequenced are out of phase. 
+
