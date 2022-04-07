@@ -36,7 +36,7 @@ The Pac
 # Time frame 
 The projectplan specifies the event from the 29th of march til the 18th of may, which is the last day of the project. Changes to the current plan may occur at a later state.
 Schedules of project plan is available.
-![2022 03 29_GA_scheme](https://user-images.githubusercontent.com/98015150/160580051-ce525fbb-8998-4ab9-9c1b-99f9be46dd80.jpg)
+![2022 04 07_scheme](https://user-images.githubusercontent.com/98015150/162192988-f988d014-e12c-4a17-81c6-d81be00fb43f.jpg)
 
 Table 1. Tasks to be performed with time-consuming tasks specified.
 
