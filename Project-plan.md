@@ -30,17 +30,7 @@ Input: PacBio genome data for DNA and Illumina for RNA
 Output: Genome assembly and data for and after differential expression. Graphics.
 
 ### What happens in each step?
-Methods as in the study (I will not perform the first parts of culturing)
-DNA extraction: 
-Leptospirillum ferriphilum was grown with iron as electron donor and the DNA for sequencing was isolated using and extraction kit called Qiagen.
-RNA and protein isolation:
-continuous cultivation of Leptospirillum ferriphilum was followed by Leptospirillum ferriphilum  being cultured in bioleaching flask. 
-DNA sequencing and genomic analyses:
-Genomic DNA was sequences using PacBio SMRT cells. In my methods I will be using Canu for genome assembly. An assembly was performed and the larger contig was investigated. The quality of the assembly will be assessed using MUMerplot. Prokka is used for genome annotating for investigating sequences which are protein encoding. Functional annotation using related genomes. Again used prokka to search for the best hits wth an E value over 10^9. Used annotation tools for functionalities.
-RNA seq and transcript analysis:
-Illumina was applied for library preparation and HiSeq2500 was used for pair end sequencing and resulted in 5 samples of Leptospirillum ferriphilum. Raw reads of RNA is the input for timmomatic where they are being preprocessed. Quality of the raw reads of RNA will be investigated both prior to and after proprocessing of reads, this will be performed using FastQC. These preprosecced reads are then to be mapped (I will be using HtSeq). After these have been mapped, analysis of differential expression was performed using Deseq2 which is a library in R and gave raw counts. 
-Proteomics and protein identification:
-Mass spectrometry was performed and recorded using a software called Xcalibur and then proteins were identified using Andromeda and LFQ algorithm. Fasta protein was the output here.
+
 
 # Time frame 
 The projectplan specifies the event from the 29th of march til the 18th of may, which is the last day of the project. Changes to the current plan may occur at a later state.
@@ -63,7 +53,7 @@ The different data types are stored in different folders for raw DNA, reference,
 In folder DNA_raw_data there are six files
 In folder reference there are one file containing the reference genome.
 In folder RNA_raw_data there are ten files , 5 times 2 of each identifier called *_1 and *_2.
-In folder RNA_trimmed there are 40 files which has are preprocessed already.
+In folder RNA_trimmed there are 40 files which are preprocessed already.
 
 # Further analysis
 In the time frame I have put aside some time for further analysis which are not required to pass the course. Further analysis would include:
