@@ -66,5 +66,6 @@ In folder RNA_raw_data there are ten files , 5 times 2 of each identifier called
 In folder RNA_trimmed there are 40 files which has are preprocessed already.
 
 # Further analysis
-In the time frame I have put aside some time for further analysis which are not required to pass the course. Therefore, rearrangement of the project plan may be needed at a late
+In the time frame I have put aside some time for further analysis which are not required to pass the course. Further analysis would include:
+Assembly refinement and using other softwares for comparsion, annotation refinement, analysing function and metabloic capabilities, comparative genomics (from synteny further analyse a common gene), identification of other sequences in the genome and possibly deepend analysis of differential expression output.
 
