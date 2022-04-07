@@ -1,5 +1,5 @@
 # Method
-Quast was used to evaluate the quality of the assembly. To run the analysis I specified a reference genom which quast compared the assembly to. In other words, the software validated how well these contigs aligned to the reference. 
+Quast (1) was used to evaluate the quality of the assembly. To run the analysis I specified a reference genom which quast compared the assembly to. In other words, the software validated how well these contigs aligned to the reference. 
 
 # Results
 The results showed that 3 contigs aligned to the reference, where as one was evaluated as misasmebled. However, this may rather be due to that the genome assembly doesn't contain an origin of replication as the reference do. The length of the longest contig was 2 561 111 bases which is similar to the contig 1 in the study by christel et al. 2017. Total length of the contigs was deterimed to 2 622 286 which makes it  clear that the presented contig was by far the longest. Quast result showed that LGA50 was equal to 1 and this means that only one contig is needed to cover over 50% of the genome. The gneome fraction, measure of how well the assembly cover the refernce, was evaluated to 97.6%. 
@@ -25,3 +25,8 @@ Why do you think your assembly is better/worse than the public one?
 In the study the assembly was given at a sequencing facility using HGAP3 and consensus correction. HGAP3 is a PacBio assembly pipeline which performs shogun metagenomics methods to then make assemblies of sequences. In the method DNA methylation is incorpreted which increase the accuracy of the method (https://www.pacb.com/auto_tags/hgap3/). Other then using another method which could influence the results, they use consensus correction using another tool. The different methods will influence the results and the extent of their analysis will most certainly increase the quality of their results compared to the methods I’ve chosen.   
 
 When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genome. Is this expected? Does that mean your assembly is bad? Why? 
+
+
+***
+`(1) Gurevich, Alexey, Vladislav Saveliev, Nikolay Vyahhi, och Glenn Tesler. ”QUAST: Quality Assessment Tool for Genome Assemblies”. Bioinformatics 29, nr 8 (15 april 2013): 1072–75. https://doi.org/10.1093/bioinformatics/btt086.
+`
