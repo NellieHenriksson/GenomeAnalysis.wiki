@@ -30,7 +30,8 @@ Input: PacBio genome data for DNA and Illumina for RNA
 Output: Genome assembly and data for and after differential expression. Graphics.
 
 ### What happens in each step?
-
+Details on what happens in each step will be specified in the folder for each method. Here is an overview. 
+The Pac
 
 # Time frame 
 The projectplan specifies the event from the 29th of march til the 18th of may, which is the last day of the project. Changes to the current plan may occur at a later state.
@@ -56,10 +57,7 @@ In folder RNA_raw_data there are ten files , 5 times 2 of each identifier called
 In folder RNA_trimmed there are 40 files which are preprocessed already.
 
 Further, in Uppmax there is a folder correspongding to each method: 
-01_genomeanalysis, 02....etx. 
-In each folder respectivly there is a readme file which explains the different objects in that directory. Each folder contains a script (ending with .sh) which is the code used for that specific analysis. The scripts are numbered in the same way as they are here in the wiki. So that the script for the 01 Genomeanalysis is marked with 01 in the scriptname. This number also corresponds to the order of which the analysis was carried out. The input and output for each analysis will be stored in differenct directories within that analysis main folder to clarify which files are output (results of analysis) and which files that were input (used for the analysis). 
-
-Of the Uppmax content, the code will be uploaded to Github.  
+Genome assembly, quality of assembly, quality control of reads, pre processing, quality control of trimmed reads, annotation, synteny, mapping, counting reads and differential expression. In each folder, respectivly, there is a readme file which explains the different objects in that directory. Each folder contains a script (ending with .sh) which is the code used for that specific analysis. The scripts are numbered in the same way as they are here in the wiki. So that the script for the 01 Genome assembly is marked with 01, 02 Quality assesment is marked with 02 etc. in the scriptnames. This number also corresponds to the order of which the analysis was carried out. The input and output for each analysis will be stored in differenct directories within that analysis main folder to clarify which files are output (results of analysis) and which files that were input (used for the analysis). 
 
 In github there will be a directory where one can acess the code used for the whole procedure, there will also be a directory storing plots and graphs which was recieved. 
 
