@@ -1,0 +1,1 @@
+RNA mapping to assembly using BWA
