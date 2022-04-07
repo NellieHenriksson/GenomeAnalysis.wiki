@@ -1,7 +1,7 @@
-# Quality control for Illumina raw reads of RNA
-To recieve a good mapping quality result the RNA reads need to meet a certain quality. To evaluate wether they meet the quality required I have validated them using FastQC. FastQC takes the fastq files of Illumina raw reads as input and produce a diagram which visualizes the quality of the bases in each sequence. The tool produce html based reports and produce diagrams that are colourmapped enabling anlaysing of quality.
+# Method
+To recieve a good mapping quality result the RNA reads (Illumina raw reads of RNA) need to meet a certain quality. To evaluate wether they meet the quality required I have validated them using FastQC. FastQC takes the fastq files of Illumina raw reads as input and produce a diagram which visualizes the quality of the bases in each sequence. The tool produce html based reports and produce diagrams that are colourmapped enabling anlaysing of quality.
 
-## Results
+# Results
 Using FastQC I recieved quality control for the 10 reads. The retirved files all gave a visualization of the quality scores which enabled me to detect that 4 of the ten reads are in clear need of trimming, since they are (the yellow part) visible in the red part of the visualisation, meaning that they do not meet the quality prefered. Never the less, of the remaining reads some still cross the red marker with their standard diviation.
 Theese are:
 ERR2036629_1_fastqc.html
