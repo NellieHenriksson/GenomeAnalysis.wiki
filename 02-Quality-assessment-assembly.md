@@ -1,7 +1,7 @@
-# Quality assessment 
+# Method
 Quast was used to evaluate the quality of the assembly. To run the analysis I specified a reference genom which quast compared the assembly to. In other words, the software validated how well these contigs aligned to the reference. 
 
-## Quality results
+# Results
 The results showed that 3 contigs aligned to the reference, where as one was evaluated as misasmebled. However, this may rather be due to that the genome assembly doesn't contain an origin of replication as the reference do. The length of the longest contig was 2 561 111 bases which is similar to the contig 1 in the study by christel et al. 2017. Total length of the contigs was deterimed to 2 622 286 which makes it  clear that the presented contig was by far the longest. Quast result showed that LGA50 was equal to 1 and this means that only one contig is needed to cover over 50% of the genome. The gneome fraction, measure of how well the assembly cover the refernce, was evaluated to 97.6%. 
 Quast also produced two diagrams comparing the reference with the assembled genome of L. ferriphilium. The figures below shows the reference (in black) and the assembly (in red). Where figure 1 shows how the GC content and windows in percentage (k-mers) and the reference and assembly are similar. Figure 2 describes the cumulative length of each contig and it is clear the the reference and the assembly are very similar here, showing that the contigs found has a length as expected.    
 
