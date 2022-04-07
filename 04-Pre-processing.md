@@ -14,4 +14,10 @@ The quality after trimming is good because the positions with low quality has be
 
 What do the LEADING, TRAILING and SLIDINGWINDOW options do? 
 
-These options are used to specify how the trimming should be carried out. Specifying leading as an option will cut bases from the start of the read, assuming that they are below the quality threshold that is specified subsequent to leading. Trailing will do the same but from the opposite direction, meaning that trimming will start from the end of the read instead. The slidingwindow option will be caried out from the 5’ end and trim the read once the average quality of the reads covered no longer exceeds the quality threshold.  
+These options are used to specify how the trimming should be carried out. Specifying leading as an option will cut bases from the start of the read, assuming that they are below the quality threshold that is specified subsequent to leading. Trailing will do the same but from the opposite direction, meaning that trimming will start from the end of the read instead. The slidingwindow option will be caried out from the 5’ end and trim the read once the average quality of the reads covered no longer exceeds the quality threshold.(1)
+
+
+***
+### References
+(1)[TrimmomaticManual_V0.32.pdf](https://github.com/NellieHenriksson/GenomeAnalysis/files/8443259/TrimmomaticManual_V0.32.pdf)
+
