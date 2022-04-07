@@ -21,4 +21,5 @@ How comparable are the results obtained from two different structural annotation
 ***
 ### References
 (1) Humann, Jodi L., Taein Lee, Stephen Ficklin, och Dorrie Main. ”Structural and Functional Annotation of Eukaryotic Genomes with GenSAS”. I Gene Prediction: Methods and Protocols, redigerad av Martin Kollmar, 29–51. Methods in Molecular Biology. New York, NY: Springer, 2019. https://doi.org/10.1007/978-1-4939-9173-0_3.
+
 (2) ”Next-generation genome annotation: we still struggle to get it right | Genome Biology | Full Text”. Åtkomstdatum 07 april 2022. https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1715-2.
