@@ -22,11 +22,12 @@ The reference and the assembly correlates well. When looking at GC content it va
 
 Why do you think your assembly is better/worse than the public one? 
 
-In the study the assembly was given at a sequencing facility using HGAP3 and consensus correction. HGAP3 is a PacBio assembly pipeline which performs shogun metagenomics methods to then make assemblies of sequences. In the method DNA methylation is incorpreted which increase the accuracy of the method (https://www.pacb.com/auto_tags/hgap3/). Other then using another method which could influence the results, they use consensus correction using another tool. The different methods will influence the results and the extent of their analysis will most certainly increase the quality of their results compared to the methods I’ve chosen.   
+In the study the assembly was given at a sequencing facility using HGAP3 and consensus correction. HGAP3 is a PacBio assembly pipeline which performs shogun metagenomics methods to then make assemblies of sequences. In the method DNA methylation is incorpreted which increase the accuracy of the method (2). Other then using another method which could influence the results, they use consensus correction using another tool. The different methods will influence the results and the extent of their analysis will most certainly increase the quality of their results compared to the methods I’ve chosen.   
 
 When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genome. Is this expected? Does that mean your assembly is bad? Why? 
 
 
 ***
-`(1) Gurevich, Alexey, Vladislav Saveliev, Nikolay Vyahhi, och Glenn Tesler. ”QUAST: Quality Assessment Tool for Genome Assemblies”. Bioinformatics 29, nr 8 (15 april 2013): 1072–75. https://doi.org/10.1093/bioinformatics/btt086.
-`
+(1) Gurevich, Alexey, Vladislav Saveliev, Nikolay Vyahhi, och Glenn Tesler. ”QUAST: Quality Assessment Tool for Genome Assemblies”. Bioinformatics 29, nr 8 (15 april 2013): 1072–75. https://doi.org/10.1093/bioinformatics/btt086.
+
+(2) ”HGAP3 Archives - PacBio”. Åtkomstdatum 07 april 2022. https://www.pacb.com/auto_tags/hgap3/.
