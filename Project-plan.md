@@ -32,7 +32,7 @@ Output: Genome assembly and data for and after differential expression. Graphics
 ### What happens in each step?
 Details on what happens in each step will be specified in the folder for each method. Here is an overview.
  
-Genome assembly is where the PacBio DNA data is assembled using canu software. By using Canu, correction, trimming and assembly  will be performed in the same tool (https://canu.readthedocs.io/en/latest/quick-start.html)
+Genome assembly is where the PacBio DNA data is assembled using canu software. By using Canu, correction, trimming and assembly  will be performed in the same tool (1)
 The quality of the assembly will then be evaluated to make sure it meets the requirements. This will be performed using quast. The output from quast will allow comparsion with the study to evaluate if the results are similar at this point. For the Illumina RNA data the raw reads will have to be evlauated prior to and after the pre processing of the reads. To evaluate the quality I will use FastQc and for the pre processing trimmomatic will be used to cut the bases which doesn't meet the quality requirements. The DNA will be annotated using prokka to look for features in the genome, followed by a synteny comparsion using Blast to validate which organisms the now annotated genome matches to. When the annotation of the DNA and the processing of RNA reads is completed, RNA will be aligned to the DNA reference (given of annotation) in the step called mapping. BWA will be used and will so since the bacterial genome is prokaryotic. To validate how these reads map to the genes on the annotation I will use the Htseq software which will provide me with the material for the latter differential expression analysis. The differential analysis is the final part of the procedure and is carried out to compare the expression of genes between samples so that hopefully functions can be related to a organism. 
 
 # Time frame 
@@ -67,3 +67,7 @@ In github there will be a directory where one can acess the code used for the wh
 In the time frame I have put aside some time for further analysis which are not required to pass the course. Further analysis would include:
 Assembly refinement and using other softwares for comparsion, annotation refinement, analysing function and metabloic capabilities, comparative genomics (from synteny further analyse a common gene), identification of other sequences in the genome and possibly deepend analysis of differential expression output.
 
+
+***
+### References
+(1) ”Canu Quick Start — canu 2.2 documentation”. Åtkomstdatum 07 april 2022. https://canu.readthedocs.io/en/latest/quick-start.html.
