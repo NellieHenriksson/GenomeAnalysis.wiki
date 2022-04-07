@@ -36,15 +36,16 @@ K-mers are substring of a length (k) in the sequence data. The K-mers are used t
 
 Some assemblers can include a read correction step before doing the assembly. What is this step doing? 
 
-The correction step in this analysis is performed using Canu. In canu tutorial it is explained that the correction is carried out to replace noisy reads with consensus sequences. The correction is calculated from the overlapping reads and will replace the sequences which are unwanted. (https://canu.readthedocs.io/en/latest/tutorial.html) 
+The correction step in this analysis is performed using Canu. In canu tutorial it is explained that the correction is carried out to replace noisy reads with consensus sequences. The correction is calculated from the overlapping reads and will replace the sequences which are unwanted. (1)
 
 How different do different assemblers perform for the same data? 
 
 Can you see any letter apart from ACTG in your assembly? If so, what are those? 
 
-### Refererences
+
 
 ***
+### Refererences
 (1) ”Canu Quick Start — canu 2.2 documentation”. Acess date 07 april 2022. https://canu.readthedocs.io/en/latest/quick-start.html.
 
 ***
