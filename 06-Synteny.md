@@ -1,6 +1,9 @@
+## Method
+A homology search was carried out to investigate how similar the annotated genome of Leptospirillum ferriphilum was to the reference genome of Leptospirillum ferriphilum. To investigate the relation I used blastn; a program provided by BLAST, it takes the nucleotide query (annotated genome) and a reference genome and search agianst the nucletotide database (1). In the script I specified which parameters I thought were of interest in my analysis (see figure 1). 
+
 ## Results
 
-There are several hits which match te query very well. This can be seen on the percentage identity which is close to 100% for many hits. However, it can be detected that there are diferent organims of which the sequence is present because they start and end at different points. Overall it can be seen that the length of the sequences are the same for a large quanity of the hits given which together with the identity perectage is an indication that the sequences are the same or at least has a common ancestor. All of the hits has the same sequence id. Hence, the query indeed match well with the sequence id OBMB01000001.1. A quick ncbi search confirms the hypothesis that te sequence id belongs to Leptospirillum ferriphilum (1). Figure 1 below shows the top hits provided by the analysis.
+There are several hits which match te query very well. This can be seen on the percentage identity which is close to 100% for many hits. However, it can be detected that there are diferent organims of which the sequence is present because they start and end at different points. Overall it can be seen that the length of the sequences are the same for a large quanity of the hits given which together with the identity perectage is an indication that the sequences are the same or at least has a common ancestor. All of the hits has the same sequence id. Hence, the query indeed match well with the sequence id OBMB01000001.1. A quick ncbi search confirms the hypothesis that te sequence id belongs to Leptospirillum ferriphilum (2). Figure 1 below shows the top hits provided by the analysis.
 
 ![2022 04 19_blast](https://user-images.githubusercontent.com/98015150/164028851-724cdae1-048b-40b0-8ed2-aad0a9a43ff9.jpg)
 
@@ -18,7 +21,7 @@ The e-value changes how many hits that are expected merely by chance. So if the 
 
 How is the alignment score calculated? 
 
-In an alignment calculation the pairs of sequences are aligned so that they are coupled together. Each pair in the alignment is given one value and the alignmentscore is then the sum of these values divided by the length of the paired sequences. (2) 
+In an alignment calculation the pairs of sequences are aligned so that they are coupled together. Each pair in the alignment is given one value and the alignmentscore is then the sum of these values divided by the length of the paired sequences. (1) 
 
 How important is the number of threads when you blast against a database or against a particular sequence? 
 
@@ -27,9 +30,9 @@ Number of threads is important if one wants to avoid the search taking to much t
 
 ***
 ### References
-(1)”Leptospirillum Ferriphilum Isolate Pb_238 Genome Assembly, Contig: Unitig_0_quiver, Whole Genome Shotgun Sequence”, 28 oktober 2017. 1270096774. NCBI Nucleotide Database. http://www.ncbi.nlm.nih.gov/nuccore/OBMB01000001.1.
 
+(1) Wheeler, David, och Medha Bhagwat. BLAST QuickStart. Comparative Genomics: Volumes 1 and 2. Humana Press, 2007. https://www.ncbi.nlm.nih.gov/books/NBK1734/.
 
-(2) Wheeler, David, och Medha Bhagwat. BLAST QuickStart. Comparative Genomics: Volumes 1 and 2. Humana Press, 2007. https://www.ncbi.nlm.nih.gov/books/NBK1734/.
+(2)”Leptospirillum Ferriphilum Isolate Pb_238 Genome Assembly, Contig: Unitig_0_quiver, Whole Genome Shotgun Sequence”, 28 oktober 2017. 1270096774. NCBI Nucleotide Database. http://www.ncbi.nlm.nih.gov/nuccore/OBMB01000001.1.
 
 (3) Madden, Tom. Threading By Query. BLAST® Command Line Applications User Manual [Internet]. National Center for Biotechnology Information (US), 2021. https://www.ncbi.nlm.nih.gov/books/NBK571452/.
