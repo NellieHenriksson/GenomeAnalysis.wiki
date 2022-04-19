@@ -2,6 +2,8 @@ RNA mapping to assembly using BWA
 
 The reads that I am using has a length of approximately 126 bp. I have chosen to used bwa mem accordingly. The command mem uses seeding alignments and extends these using a smith waterman algorithm which is supposed to be a better option for reads between 70 and 1Mbp than other algorithms in the bwa package which is better with shorter reads. (1)
 
+For the mapping I used the pre trimmed RNA reads provided in the folder of rawdata. Hence, not the reads that I got using trimmomatic myself. 
+
 ## Questions
 What percentage of your reads map back to your contigs? Why do you think that is? 
 
