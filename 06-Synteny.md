@@ -1,3 +1,7 @@
+## Results
+The output of the blastsearch gave information about the homology with the following headlines;"6 qseqid sseqid pident qlen length qstart qend sstart send" and can be found under fi
+There are several hits which match te query very well. This can be seen on the percentage identity which is close to 100% for many hits. However, it can be detected that there are diferent organims of which the sequence is present because they start and end at different points. Overall it can be seen that the length of the sequences are the same for a large quanity of the hits given which together with the identity perectage is an indication that the sequences are the same or at least has a common ancestor. All of the hits has the same sequence id. Hence, the query indeed match well with the sequence id OBMB01000001.1. A quick ncbi search confirms the hypothesis that te sequence id belongs to Leptospirillum ferriphilum (1).
+
 ## Questions
 How relevant is the output format that you choose? 
 
@@ -9,15 +13,18 @@ The e-value changes how many hits that are expected merely by chance. So if the 
 
 How is the alignment score calculated? 
 
-In an alignment calculation the pairs of sequences are aligned so that they are coupled together. Each pair in the alignment is given one value and the alignmentscore is then the sum of these values divided by the length of the paired sequences. (1) 
+In an alignment calculation the pairs of sequences are aligned so that they are coupled together. Each pair in the alignment is given one value and the alignmentscore is then the sum of these values divided by the length of the paired sequences. (2) 
 
 How important is the number of threads when you blast against a database or against a particular sequence? 
 
-Number of threads is important if one wants to avoid the search taking to much time. For larger dataset where seeral queries is needed to be carried out at the same time this is of greater importance (2). So for a particular sequence it may not be as important however for a whole database it should definitely be considered. 
+Number of threads is important if one wants to avoid the search taking to much time. For larger dataset where seeral queries is needed to be carried out at the same time this is of greater importance (3). So for a particular sequence it may not be as important however for a whole database it should definitely be considered. 
 
 
 ***
 ### References
-(1) Wheeler, David, och Medha Bhagwat. BLAST QuickStart. Comparative Genomics: Volumes 1 and 2. Humana Press, 2007. https://www.ncbi.nlm.nih.gov/books/NBK1734/.
+(1)”Leptospirillum Ferriphilum Isolate Pb_238 Genome Assembly, Contig: Unitig_0_quiver, Whole Genome Shotgun Sequence”, 28 oktober 2017. 1270096774. NCBI Nucleotide Database. http://www.ncbi.nlm.nih.gov/nuccore/OBMB01000001.1.
 
-(2) Madden, Tom. Threading By Query. BLAST® Command Line Applications User Manual [Internet]. National Center for Biotechnology Information (US), 2021. https://www.ncbi.nlm.nih.gov/books/NBK571452/.
+
+(2) Wheeler, David, och Medha Bhagwat. BLAST QuickStart. Comparative Genomics: Volumes 1 and 2. Humana Press, 2007. https://www.ncbi.nlm.nih.gov/books/NBK1734/.
+
+(3) Madden, Tom. Threading By Query. BLAST® Command Line Applications User Manual [Internet]. National Center for Biotechnology Information (US), 2021. https://www.ncbi.nlm.nih.gov/books/NBK571452/.
