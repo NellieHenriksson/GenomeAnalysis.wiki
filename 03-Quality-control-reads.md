@@ -2,6 +2,7 @@
 To recieve a good mapping quality result the RNA reads (Illumina raw reads of RNA) need to meet a certain quality. To evaluate wether they meet the quality required I have validated them using FastQC. FastQC takes the fastq files of Illumina raw reads as input and produce a diagram which visualizes the quality of the bases in each sequence. The tool produce html based reports and produce diagrams that are colourmapped enabling anlaysing of quality. (1)
 
 # Results
+## Before pre processing
 Using FastQC I recieved quality control for the 10 reads. The retirved files all gave a visualization of the quality scores which enabled me to detect that 4 of the ten reads are in clear need of trimming, since they are (the yellow part) visible in the red part of the visualisation, meaning that they do not meet the quality prefered. Never the less, of the remaining reads some still cross the red marker with their standard diviation.
 Theese are:
 ERR2036629_1_fastqc.html
@@ -13,6 +14,9 @@ Here is an example of how it looks like when a read needs to be trimmed. This is
 Figure 1. Quality assesment of raw reads using FastQC
 
 To imporve the quality of these reads I will discard positions in the reads where the quality is less than Q20. This will be performed using trimmomatic.
+
+## After pre processing
+After the trimming event I ran the quality assessment of the reads again using the same method. Overall the results were better than before. From the per base sequence quality table it is seen that the tails of the reads have improved and fit the requirements better. However, some leads of the reads still cross the red mark indicating that they do not still  have the best quality at this point. This includes only a few bases and I have therefor not trimmed them further. 
 
 ## Questions
 
