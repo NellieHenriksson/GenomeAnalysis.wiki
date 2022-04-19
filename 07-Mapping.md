@@ -1,4 +1,7 @@
 RNA mapping to assembly using BWA
+
+The reads that I am using has a length of approximately 126 bp. I have chosen to used bwa mem accordingly. The command mem uses seeding alignments and extends these using a smith waterman algorithm which is supposed to be a better option for reads between 70 and 1Mbp than other algorithms in the bwa package which is better with shorter reads. (1)
+
 ## Questions
 What percentage of your reads map back to your contigs? Why do you think that is? 
 
@@ -11,3 +14,8 @@ How many reads do not map to genes? What does that mean? How does that relate to
 What do you interpret from your read coverage differences across the genome? 
 
 Do you see big differences between replicates? 
+
+
+***
+(1) ”bwa.1”. Recieve date 19 april 2022. http://bio-bwa.sourceforge.net/bwa.shtml#2.
+
