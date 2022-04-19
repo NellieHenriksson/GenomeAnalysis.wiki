@@ -16,7 +16,9 @@ Figure 1. Quality assesment of raw reads using FastQC
 To imporve the quality of these reads I will discard positions in the reads where the quality is less than Q20. This will be performed using trimmomatic.
 
 ## After pre processing
-After the trimming event I ran the quality assessment of the reads again using the same method. Overall the results were better than before. From the per base sequence quality table it is seen that the tails of the reads have improved and fit the requirements better. However, some leads of the reads still cross the red mark indicating that they do not still  have the best quality at this point. This includes only a few bases and I have therefor not trimmed them further. 
+After the trimming event I ran the quality assessment of the reads again using the same method. Overall the results were better than before. From the per base sequence quality table it is seen that the tails of the reads have improved and fit the requirements better. However, some leads of the reads still cross the red mark indicating that they do not still  have the best quality at this point. This includes only a few bases and I have therefor not trimmed them further. The quality of the same read as shown in figure 1 is displayed below after trimming as figure 2.
+![2022 04 19 proprocessing](https://user-images.githubusercontent.com/98015150/164033486-500f13af-a073-4dba-89f8-4641d8ce602e.jpg)
+Figure 2. Quality of ERR2036633 after trimming
 
 ## Questions
 
