@@ -23,7 +23,7 @@ In figure 1 below the input and output is specified for the different tasks of t
 Figure 1. Workflow of input and output data
 
 ### Time bottlenecks
-One example of a time-consuming analysis is the genome assembly which is evaluated to take 11.5 hours, and it will therefore be conducted early in the process. Another time-consuming analysis is the synteny comparsion performed using BWA which takes about 5 hours. The mapping and counting of RNA sequence reads that is need for the differential expression takes about 8 hours using Htseq and this is considered in the time plan.
+One example of a time-consuming analysis is the genome assembly which is evaluated to take 11.5 hours, and it will therefore be conducted early in the process. Another time-consuming analysis is the mapping performed using BWA which takes about 5 hours. The mapping and counting of RNA sequence reads that is need for the differential expression takes about 8 hours using Htseq and this is considered in the time plan.
 
 ### Input and output data in general
 Input: PacBio genome data for DNA and Illumina for RNA
