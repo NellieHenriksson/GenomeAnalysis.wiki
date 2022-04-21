@@ -1,9 +1,20 @@
 # Method
 For the annotation I have used prokka. The annotation is done to identify functions (1).
 Prokka uses two steps; identification of protein coding regions and the functionality of these proteins. This is done using Prodigal as well as comparing the coding region with other proteins.(2)
-Prokka took use of the assembly constructed (see 0
+Prokka took use of the assembly constructed in contigs (see 01_GenomeAssembly) as an input file and the output was feature files. I specified the specie, genus and that the organism is gramnegative to get as specific results as possible. I also specified --addgenes which is a command to recieve gene features for the CDS features that I recieve in the results.
 
 # Results and discussion
+The reults were 12 files. gff and gbk file which contained the features but in different formats. A summary was presented as a file and gave the following results.
+* organism: Leptosirillum ferriphilum strain
+* contigs: 3
+* bases: 2622286
+* CDS: 2624
+* CRISPR: 1
+* gene: 2679
+* rRNA: 6
+* tRNA: 48
+* tmRNA: 1
+
 
 ## Questions
 What types of features are detected by the software? Which ones are more reliable a priori?  
