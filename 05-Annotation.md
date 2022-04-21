@@ -1,6 +1,7 @@
 # Method
 For the annotation I have used prokka. The annotation is done to identify functions (1).
-Prokka uses two steps; identification of protein coding regions and the functionality of these proteins. This is done using Prodigal as well as comparing the coding region with other proteins. (2)
+Prokka uses two steps; identification of protein coding regions and the functionality of these proteins. This is done using Prodigal as well as comparing the coding region with other proteins.(2)
+Prokka took use of the assembly constructed (see 0
 
 # Results and discussion
 
