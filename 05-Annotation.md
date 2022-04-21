@@ -1,3 +1,8 @@
+# Method
+For the annotation
+
+# Results and discussion
+
 ## Questions
 What types of features are detected by the software? Which ones are more reliable a priori?  
 
