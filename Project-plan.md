@@ -17,6 +17,7 @@ With a complete closed genome one hope to reveal answers to questions about Lept
 10) Analysing differential expression (input: variables from mapping and counting RNA seq reads) - Deseq2 (R library)
 
 In figure 1 below the input and output is specified for the different tasks of the project. 
+
 ![2022 04 21_GA_flow](https://user-images.githubusercontent.com/98015150/164389561-a4eff6d4-dada-4927-8e38-4087b8fc0a49.jpg)
 
 
