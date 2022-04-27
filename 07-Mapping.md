@@ -10,6 +10,7 @@ I constructed two scripts to perform the mapping. The first was a script for con
 
 ## Questions
 What percentage of your reads map back to your contigs? Why do you think that is? 
+I should look at files given from bwa, maybee index
 
 What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects? 
 
