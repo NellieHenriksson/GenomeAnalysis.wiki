@@ -5,6 +5,9 @@ Htseq count was run using the output from the mapping (bwa), five of these files
 
 I sepcified the format to bam (-f), that the reads should be overlaped to features even though it is on the opposit strand (-s), the feature type to be cds (-t) and and attribute to be provided for each feautre ID (-i).  
 
+# Results and discussion
+The output from each run is a texfile containing the id's of each gene/sequence investigated together with a number representing how many reads were identified on that gene. The number of reads for the genes varies a lot, some genes has no reads and some has over 200. The number of reads per gene doesn't neccesariy say that much about converage because the length is not specified, neither do we at this point know if there is dupplication of reads causing it to be accounted for several times insted of just once. Neither can we say if the number of read is due to expression level. Maybe a gene express more than another and therefor more reads are identified. In the event of a gene having 0 reads, I would argue this could be due to it not expressing anyhting.
+
 ## Questions
 What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed? 
 
