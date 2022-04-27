@@ -12,6 +12,10 @@ There are several hits which match the query very well. This can be seen on the 
 
 The output of the blastsearch gave information about the homology with the following headlines;"6 qseqid sseqid pident qlen length qstart qend sstart send" 
 
+The figure below was provided using artemis. This was used to analyse the synteny between the reference genome and the annotated genome. The provided reference file of L.ferriphilium and the annotated genome shown as tig
+![act](https://user-images.githubusercontent.com/98015150/165523234-f93401bc-65c8-40d5-8add-0464f6ecd706.png)
+
+
 ## Questions
 How relevant is the output format that you choose? 
 
