@@ -1,7 +1,7 @@
 ## Method
 A homology search was carried out to investigate how similar the annotated genome of Leptospirillum ferriphilum was to the reference genome of Leptospirillum ferriphilum. To investigate the relation I used blastn; a program provided by BLAST, it takes the nucleotide query (annotated genome) and a reference genome and search agianst the nucletotide database (1). In the script I specified which parameters I thought were of interest in my analysis (see figure 1). 
 
-To visulaize synteny I used act.
+To visulaize synteny I used act. Act is a tool provided by artemis which takes the reference sequence, they annotated sequence (.fsa) and a comparsion file (the blastn output) as inputs. Act was ran in an interactive session in uppmax by importing artmeis and act through bioinfo-tools. 
 
 ## Results and discussion
 
@@ -12,7 +12,7 @@ There are several hits which match the query very well. This can be seen on the 
 
 The output of the blastsearch gave information about the homology with the following headlines;"6 qseqid sseqid pident qlen length qstart qend sstart send" 
 
-The figure below was provided using artemis. This was used to analyse the synteny between the reference genome and the annotated genome. The provided reference file of L.ferriphilium and the annotated genome shown as tig
+The figure below was provided using artemis. This was used to analyse the synteny between the reference genome and the annotated genome. The provided reference file of L.ferriphilium and the annotated genome shown as tig00000003. What can be seen here is that the two sequences has preserved formation. Red colour marks when the structure of genes is conseved/the same between the sequences and the blue colour indicate that there is variation between the structure in the two, this variation can be due to transposable elements to mention an example. The reason that the "stripes" are diagonal and not straight longitude is that the ORI is on different places between the two sequences which results in this observation.
 ![act](https://user-images.githubusercontent.com/98015150/165523234-f93401bc-65c8-40d5-8add-0464f6ecd706.png)
 
 
