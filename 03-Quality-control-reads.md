@@ -9,16 +9,18 @@ ERR2036629_1_fastqc.html
 ERR2036629_1_fastqc.html
 ERR2036630_1_fastqc.html
 ERR2036633_1_fastqc.html
-Here is an example of how it looks like when a read needs to be trimmed. This is ERR2036633_1_fastqc.html
-![2022 04 04_fastQC_pre](https://user-images.githubusercontent.com/98015150/161485400-130ecf56-ebfc-41a9-809b-4299761bc606.jpg)
+Here is an example of how it looks like when a read needs to be trimmed. This is ERR2036629
+![2022 05 03_fastqcpre](https://user-images.githubusercontent.com/98015150/166432986-c4923452-ff3a-4edc-8368-7568b8297bf9.jpg)
+
 Figure 1. Quality assesment of raw reads using FastQC
 
 To imporve the quality of these reads I will discard positions in the reads where the quality is less than Q20. This will be performed using trimmomatic.
 
 ## After pre processing
-After the trimming event I ran the quality assessment of the reads again using the same method. Overall the results were better than before. From the per base sequence quality table it is seen that the tails of the reads have improved and fit the requirements better. However, some leads of the reads still cross the red mark indicating that they do not still  have the best quality at this point. This includes only a few bases and I have therefor not trimmed them further. The quality of read ERR2036633 after trimming is shown below. The quality is seen to be better since the yellow boxes no longer cover the red area. 
-![2022 04 19 proprocessing](https://user-images.githubusercontent.com/98015150/164033486-500f13af-a073-4dba-89f8-4641d8ce602e.jpg)
-Figure 2. Quality of ERR2036633 after trimming
+After the trimming event I ran the quality assessment of the reads again using the same method. Overall the results were better than before. From the per base sequence quality table it is seen that the tails of the reads have improved and fit the requirements better. However, some leads of the reads still cross the red mark indicating that they do not still  have the best quality at this point. This includes only a few bases and I have therefor not trimmed them further. As for the quality of the read shown in figure 1 it still has one position where the quality is low at the lead of the read however it is still considered a good read by fastqc. The quality of read ERR2036629 after trimming is shown below. The quality is seen to be better since the yellow boxes no longer cover the red area at the tail of the read. 
+![2022 05 03fastqcpro](https://user-images.githubusercontent.com/98015150/166433025-b482e6c4-aeec-4b59-8dd3-ebb9fc05a29b.jpg)
+
+Figure 2. Quality of ERR2036629 after trimming
 
 ## Questions
 
