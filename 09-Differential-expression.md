@@ -1,4 +1,7 @@
 Differential expression using Deseq2
+# Method
+I found inspiration for my code (1).
+
 ## Questions
 If your expression results differ from those in the published article, why could it be?  
 
@@ -11,3 +14,8 @@ What is the q-value and how does it differ from the p-value? Which one should yo
 Do you need a normalization step? What would you normalize against? Does DESeq do it? 
 
 What would you do to increase the statistical power of you expression analysis? 
+
+
+***
+# References
+(1) Bioconducter, htseq-count input, Website http://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html, fetched 2022-05-03
