@@ -1,4 +1,8 @@
-Used for preprocessing.
+# Method
+Trimmomatic was the software that I used for processing of the RNA reads (1). The software allowed trimming of the reads with regards to the command that I specified. In the command I specified LEADING:3 TRAILING:3 SLIDINGWINDOW:1:3 MINLEN:36. I chose these based on a manual and had to try a few combinations to fit the needs of the RNA reads that was in need of trimming (2). Once the preprocessing had been preformed their quality was acessed using fastqc as in the previous step and it was validated wehter more trimming was needed and if the leading, trailing, slidingwindow and minlen option had to be changed.    
+
+# Result and discussion
+The results was better quality of the reads were the tails of the reads improved the most after trimming. If I had more time I would consider trimming a bit more of the lead of some reads. 
 
 ## Questions
 
