@@ -10,8 +10,10 @@ The output from each run is a texfile containing the id's of each gene/sequence 
 
 ## Questions
 What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed? 
-
+The distribution varies a lot, some has 0 counts and some has over 200. The number of replicates should be at least 3 but preferably over 6 which together with a good sequence depth increase the strength of the differential expression analysis (2).
 
 ***
 ## References
 (1) ”HTSeq: Analysing high-throughput sequencing data with Python — HTSeq 0.9.1 documentation”. Åtkomstdatum 27 april 2022. https://htseq.readthedocs.io/en/release_0.9.1/index.html.
+(2) Lecture "RNA sequence mapping DE analysis 2022", Elina Immonen, April 28th 2022
+
