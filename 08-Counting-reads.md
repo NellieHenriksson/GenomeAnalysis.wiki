@@ -15,5 +15,6 @@ The distribution varies a lot, some has 0 counts and some has over 200. The numb
 ***
 ## References
 (1) ”HTSeq: Analysing high-throughput sequencing data with Python — HTSeq 0.9.1 documentation”. Åtkomstdatum 27 april 2022. https://htseq.readthedocs.io/en/release_0.9.1/index.html.
+
 (2) Lecture "RNA sequence mapping DE analysis 2022", Elina Immonen, April 28th 2022
 
