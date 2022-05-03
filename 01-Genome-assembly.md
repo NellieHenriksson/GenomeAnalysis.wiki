@@ -32,7 +32,7 @@ In the study they obtained two contigs when polished. They were of the length 2�
 
 What is the difference between contig and unitig? 
 
-Contigs are continuous sequences without gaps in them. They can consist of several unitigs. A unitig is a subset of fragments which overlap in a unique way (2).  
+Contigs are continuous sequences without gaps in them. They can consist of several unitigs. A unitig is a subset of fragments which overlap in a unique way (3).  
 
 What is the difference between contig and scaffold? 
 
@@ -56,5 +56,7 @@ Can you see any letter apart from ACTG in your assembly? If so, what are those?
 ### Refererences
 (1) ”Canu Quick Start — canu 2.2 documentation”. Acess date 07 april 2022. https://canu.readthedocs.io/en/latest/quick-start.html.
 
-(2) [PacBio_Hybrid_Assembly_Practical.pdf](https://github.com/NellieHenriksson/GenomeAnalysis/files/8443189/PacBio_Hybrid_Assembly_Practical.pdf)
+(2) Christel, Stephan, Malte Herold, Sören Bellenberg, Mohamed El Hajjami, Antoine Buetti-Dinh, Igor V. Pivkin, Wolfgang Sand, Paul Wilmes, Ansgar Poetsch, och Mark Dopson. ”Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT”. Applied and Environmental Microbiology 84, nr 3 (17 januari 2018): e02091-17. https://doi.org/10.1128/AEM.02091-17.
+
+(3) [PacBio_Hybrid_Assembly_Practical.pdf](https://github.com/NellieHenriksson/GenomeAnalysis/files/8443189/PacBio_Hybrid_Assembly_Practical.pdf)
 
