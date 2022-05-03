@@ -9,7 +9,9 @@ What canu does is that it loads the reads that I spcifed (the DNA raw reads from
 # Results and discussion
 The output from the assembly is contigs. In total 3 contigs were produced with length and nr of reads as follows:
 > tig00000002 len=45038 reads=23
+
 > tig00000003 len=2561111 reads=3532. 
+
 > tig00000004 len=16137 reads=1 - this one is suggested to be a repeat by the software.
  
 The quality assessment of these will be performed using quast. For further information about quality turn to Quality assessment.
