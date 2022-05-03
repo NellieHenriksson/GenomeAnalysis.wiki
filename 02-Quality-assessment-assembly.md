@@ -16,7 +16,7 @@ Quast also produced two diagrams comparing the reference with the assembled geno
 ![quast_length_contigs](https://user-images.githubusercontent.com/98015150/161512737-a6b3a261-2d5d-4615-9bbe-687d54b0d3ef.jpg)
 
 ### Mummerplot
-Mummerplot produced the figure shown below. It can be seen that the reference genome and the alignment follow eachother quite nicely in parallele. However, the 
+Mummerplot produced the figure shown below. The red is my assembly. Can evaluate based on coverage and that it is a straight line. pos 1 in reference is not pos 1 in assembly thats why it is choped up into 2 pieces. If ref against ref it would go from one corner to the other, diagonal. This is a good assembly becuase there are no gaps.
 
 ![2022 04 08_quality_mummerplot](https://user-images.githubusercontent.com/98015150/162456352-c83de2a1-b435-4a50-84e5-e9700acf7c6a.jpg)
 
