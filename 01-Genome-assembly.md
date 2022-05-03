@@ -49,7 +49,7 @@ The correction step in this analysis is performed using Canu. In canu tutorial i
 How different do different assemblers perform for the same data? 
 
 Can you see any letter apart from ACTG in your assembly? If so, what are those? 
-
+No
 
 
 ***
