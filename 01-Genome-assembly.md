@@ -13,6 +13,8 @@ The output from the assembly is contigs. In total 3 contigs were produced with l
 > tig00000003 len=2561111 reads=3532. 
 
 > tig00000004 len=16137 reads=1 - this one is suggested to be a repeat by the software.
+
+In the paper (2) 2 contigs were found with a similare length to the tig02 and tig03, the tig04 is therefor likely a repeat as canu specified.
  
 The quality assessment of these will be performed using quast. For further information about quality turn to Quality assessment.
 
