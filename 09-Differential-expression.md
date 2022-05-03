@@ -3,6 +3,7 @@ Differential expression using Deseq2
 I found inspiration for my code (1).
 
 # Results and discussion
+MA plot of foldchange over the mean of normalized counts.
 ![2022 05 03foldchange counts](https://user-images.githubusercontent.com/98015150/166466021-08343827-9294-4f32-ab85-98ee32a300ba.jpg)
 
 
