@@ -2,6 +2,10 @@ Differential expression using Deseq2
 # Method
 I found inspiration for my code (1).
 
+# Results and discussion
+![2022 05 03foldchange counts](https://user-images.githubusercontent.com/98015150/166466021-08343827-9294-4f32-ab85-98ee32a300ba.jpg)
+
+
 ## Questions
 If your expression results differ from those in the published article, why could it be?  
 
