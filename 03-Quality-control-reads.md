@@ -3,7 +3,7 @@ To recieve a good mapping quality result the RNA reads (Illumina raw reads of RN
 
 I ran fastqc specifying -f for format to be in fastq.
 
-# Results
+# Results and discussion
 ## Before pre processing
 Using FastQC I recieved quality control for the 10 reads. The retirved files all gave a visualization of the quality scores which enabled me to detect that 4 of the ten reads are in clear need of trimming, since they are (the yellow part) visible in the red part of the visualisation, meaning that they do not meet the quality prefered. Never the less, of the remaining reads some still cross the red marker with their standard diviation.
 Theese are:
@@ -46,7 +46,7 @@ One reason that the quality drop at the end of the read, as visible in the FASTQ
 
 
 ***
-### References
+# References
 (1) ”Babraham Bioinformatics - FastQC A Quality Control tool for High Throughput Sequence Data”. Åtkomstdatum 07 april 2022. https://www.bioinformatics.babraham.ac.uk/projects/fastqc/.
 
 (2) Lecture 220330_Assembly2_Lisa-3, Lisa Klasson, 2022-03-30
