@@ -8,13 +8,13 @@ To visulaize synteny I used act. Act is a tool provided by artemis which takes t
 There are several hits which match the query very well. This can be seen on the percentage identity which is close to 100% for many hits. However, it can be detected that there are different organims of which the sequence is present because they start and end at different points. Overall it can be seen that the length of the sequences are the same for a large quanity of the hits given which together with the identity perectage is an indication that the sequences are the same or at least has a common ancestor. All of the hits has the same sequence id. Hence, the query indeed match well with the sequence id OBMB01000001.1. A quick ncbi search confirms the hypothesis that te sequence id belongs to Leptospirillum ferriphilum (2). Figure 1 below shows the top hits provided by the analysis. My result is that the quality of the assembly is good becuase it match the intended sequence.
 
 ![2022 04 19_blast](https://user-images.githubusercontent.com/98015150/164028851-724cdae1-048b-40b0-8ed2-aad0a9a43ff9.jpg)
-
+Figure 1
 
 The output of the blastsearch gave information about the homology with the following headlines;"6 qseqid sseqid pident qlen length qstart qend sstart send" 
 
-The figure below was provided using artemis. This was used to analyse the synteny between the reference genome and the annotated genome. The provided reference file of L.ferriphilium and the annotated genome shown as tig00000003. What can be seen here is that the two sequences has preserved formation. Red colour marks when the structure of genes is conseved/the same between the sequences and the blue colour indicate that there is variation between the structure in the two, this variation can be due to transposable elements to mention an example. The reason that the "stripes" are diagonal and not straight longitude is that the ORI is on different places between the two sequences which results in this observation.
+The figure below, figure 2, was provided using artemis. This was used to analyse the synteny between the reference genome and the annotated genome. The provided reference file of L.ferriphilium and the annotated genome shown as tig00000003. What can be seen here is that the two sequences has preserved formation. Red colour marks when the structure of genes is conseved/the same between the sequences and the blue colour indicate that there is variation between the structure in the two, this variation can be due to transposable elements to mention an example. The reason that the "stripes" are diagonal and not straight longitude is that the ORI is on different places between the two sequences which results in this observation.
 ![act](https://user-images.githubusercontent.com/98015150/165523234-f93401bc-65c8-40d5-8add-0464f6ecd706.png)
-
+Figure 2
 
 ## Questions
 How relevant is the output format that you choose? 
@@ -35,7 +35,7 @@ Number of threads is important if one wants to avoid the search taking to much t
 
 
 ***
-### References
+# References
 
 (1) Wheeler, David, och Medha Bhagwat. BLAST QuickStart. Comparative Genomics: Volumes 1 and 2. Humana Press, 2007. https://www.ncbi.nlm.nih.gov/books/NBK1734/.
 
