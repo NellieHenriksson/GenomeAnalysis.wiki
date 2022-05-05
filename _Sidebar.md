@@ -1,5 +1,5 @@
 To do's
-interpret mummerplot
+
 do another assembly using other tool to compare?
 add references for lectures
 
