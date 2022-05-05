@@ -51,6 +51,7 @@ When running metaQuast for a metagenome, it may happen that very few contigs map
 
 
 ***
+# References
 (1) Gurevich, Alexey, Vladislav Saveliev, Nikolay Vyahhi, och Glenn Tesler. ”QUAST: Quality Assessment Tool for Genome Assemblies”. Bioinformatics 29, nr 8 (15 april 2013): 1072–75. https://doi.org/10.1093/bioinformatics/btt086.
 
 (2) ”The MUMmer 3 manual”. Åtkomstdatum 05 maj 2022. http://mummer.sourceforge.net/manual/.
