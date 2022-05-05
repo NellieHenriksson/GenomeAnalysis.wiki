@@ -56,7 +56,7 @@ No
 
 
 ***
-### Refererences
+# Refererences
 (1) ”Canu Quick Start — canu 2.2 documentation”. Acess date 07 april 2022. https://canu.readthedocs.io/en/latest/quick-start.html.
 
 (2) Christel, Stephan, Malte Herold, Sören Bellenberg, Mohamed El Hajjami, Antoine Buetti-Dinh, Igor V. Pivkin, Wolfgang Sand, Paul Wilmes, Ansgar Poetsch, och Mark Dopson. ”Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT”. Applied and Environmental Microbiology 84, nr 3 (17 januari 2018): e02091-17. https://doi.org/10.1128/AEM.02091-17.
