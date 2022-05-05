@@ -43,7 +43,7 @@ How comparable are the results obtained from two different structural annotation
 
 
 ***
-### References
+# References
 (1) 220419_Annotation_Lisa lecture in Genome Analysis, Uppsala University 2022.
 (2) ”Galaxy Training: Genome Annotation with Prokka”. Åtkomstdatum 21 april 2022. https://training.galaxyproject.org/training-material/topics/genome-annotation/tutorials/annotation-with-prokka/tutorial.html.
 
