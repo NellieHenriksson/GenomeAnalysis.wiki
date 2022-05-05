@@ -12,7 +12,8 @@ For mummerplot -b was specified to compute both forward and reverse complement s
 
 # Results and discussion
 ### Quast
-The results showed that 3 contigs aligned to the reference, where as one was evaluated as misasmebled. However, this may rather be due to that the genome assembly doesn't contain an origin of replication as the reference do. Hence, position one for the reference is not the sam as for the assembly. The length of the longest contig was 2 561 111 bases which is similar to the contig 1 in the study by christel et al. 2017. Total length of the contigs was deterimed to 2 622 286 which makes it  clear that the presented contig was by far the longest. Quast result showed that LGA50 was equal to 1 and this means that only one contig is needed to cover over 50% of the genome. The gneome fraction, measure of how well the assembly cover the refernce, was evaluated to 97.6%. 
+The results showed that 3 contigs aligned to the reference, where as one was evaluated as misasmebled. However, this may rather be due to that the genome assembly doesn't contain an origin of replication as the reference do. Hence, position one for the reference is not the sam as for the assembly. The length of the longest contig was 2 561 111 bases which is similar to the contig 1 in the study by christel et al. 2017. Total length of the contigs was deterimed to 2 622 286 which makes it  clear that the presented contig was by far the longest. Quast result showed that LGA50 was equal to 1 and this means that only one contig is needed to cover over 50% of the genome. The gneome fraction, measure of how well the assembly cover the refernce, was evaluated to 97.6%, see table 1.
+
 Quast also produced two diagrams comparing the reference with the assembled genome of L. ferriphilium. The figures below shows the reference (in black) and the assembly (in red). Where figure 1 shows how the GC content and windows in percentage (k-mers) and the reference and assembly are similar. Figure 2 describes the cumulative length of each contig and it is clear the the reference and the assembly are very similar here, showing that the contigs found has a length as expected.    
 
 Table 1
@@ -25,9 +26,11 @@ Figure 1
 Figure 2
 
 ### Mummerplot
-Mummerplot produced the figure shown below. The red is my assembly. Can evaluate based on coverage and that it is a straight line. pos 1 in reference is not pos 1 in assembly thats why it is choped up into 2 pieces. If ref against ref it would go from one corner to the other, diagonal. This is a good assembly becuase there are no gaps.
+Mummerplot produced the results shown in figure 3 below. 
+The red is my assembly. Can evaluate based on coverage and that it is a straight line. pos 1 in reference is not pos 1 in assembly thats why it is choped up into 2 pieces. If ref against ref it would go from one corner to the other, diagonal. This is a good assembly becuase there are no gaps.
 
 ![2022 04 08_quality_mummerplot](https://user-images.githubusercontent.com/98015150/162456352-c83de2a1-b435-4a50-84e5-e9700acf7c6a.jpg)
+Figure 3
 
 ## Questions
 What do measure like N50, N90 etc mean? How can they help to evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig..)? 
