@@ -22,7 +22,7 @@ These options are used to specify how the trimming should be carried out. Specif
 
 
 ***
-### References
+# References
 (1) [TrimmomaticManual_V0.32.pdf](https://github.com/NellieHenriksson/GenomeAnalysis/files/8632465/TrimmomaticManual_V0.32.pdf)
 
 
