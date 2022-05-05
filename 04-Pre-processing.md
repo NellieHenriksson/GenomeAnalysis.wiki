@@ -10,7 +10,7 @@ How many reads have been discarded after trimming?
 
 How can this affect your future analysis and results? 
 
-When trimming the raw reads to receive higher quality of the reads, some reads will of course be lost. This can cause that the library of reads doesn’t fully represent the gene expressions. Some reads which aren’t highly expressed will not be represented in the data and can be discarded in the believe that they were caused by noise. Discarding reads can cause that the differential expression doesn’t represent the reality. This since the counts will not represent the true values but rather the reads with quality over the specified threshold (Q20). The good things about trimming is that the quality is improved and this will be beneficial when mapping because low quality reads may map incorrectly and bias the result.  
+When trimming the raw reads to receive higher quality of the reads, some reads will of course be lost. This can cause that the library of reads doesn’t fully represent the gene expressions. Some reads which aren’t highly expressed will not be represented in the data and can be discarded in the believe that they were caused by noise. Discarding reads can cause that the differential expression doesn’t represent the reality. This since the counts will not represent the true values but rather the reads with quality over the specified threshold (Q20). The good things about trimming is that the quality is improved and this will be beneficial when mapping because low quality reads may map incorrectly and bias the result. (3)  
 
 How is the quality of your data after trimming? 
 
@@ -25,5 +25,6 @@ These options are used to specify how the trimming should be carried out. Specif
 ### References
 (1)[TrimmomaticManual_V0.32.pdf](https://github.com/NellieHenriksson/GenomeAnalysis/files/8443259/TrimmomaticManual_V0.32.pdf)
 (2) ”USADELLAB.org - Trimmomatic: A flexible read trimming tool for Illumina NGS data”. Åtkomstdatum 03 maj 2022. http://www.usadellab.org/cms/?page=trimmomatic.
+(3) Lecture RNA-seq_Mapping_DEanalysis_El-2022 Genome Analysis, Elina Immonen, 2022-04-28
 
 
