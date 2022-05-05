@@ -1,6 +1,8 @@
 # Method
 To recieve a good mapping quality result the RNA reads (Illumina raw reads of RNA) need to meet a certain quality. To evaluate wether they meet the quality required I have validated them using FastQC. FastQC takes the fastq files of Illumina raw reads as input and produce a diagram which visualizes the quality of the bases in each sequence. The tool produce html based reports and produce diagrams that are colourmapped enabling anlaysing of quality. (1)
 
+I ran fastqc specifying -f for format to be in fastq.
+
 # Results
 ## Before pre processing
 Using FastQC I recieved quality control for the 10 reads. The retirved files all gave a visualization of the quality scores which enabled me to detect that 4 of the ten reads are in clear need of trimming, since they are (the yellow part) visible in the red part of the visualisation, meaning that they do not meet the quality prefered. Never the less, of the remaining reads some still cross the red marker with their standard diviation.
@@ -40,9 +42,11 @@ The raw RNA reads need trimming because they have positions which don’t meet t
 
 What can generate the issues you observe in your data? Can these cause any problems during subsequent analysis? 
 
-One reason that the quality drop at the end of the read, as visible in the FASTQC produced diagram is due to phasing. This is a problem especially for Illumina. Illumina processes the high quality reads first and incorporate one cell at a time. Over time some molecules may be sequenced at the same time which causes these to be out of sync, resulting in a reduced signal as well as quality score. In other words, the molecules sequenced are out of phase. 
+One reason that the quality drop at the end of the read, as visible in the FASTQC produced diagram is due to phasing. This is a problem especially for Illumina. Illumina processes the high quality reads first and incorporate one cell at a time. Over time some molecules may be sequenced at the same time which causes these to be out of sync, resulting in a reduced signal as well as quality score. In other words, the molecules sequenced are out of phase. (2)
 
 
 ***
 ### References
 (1) ”Babraham Bioinformatics - FastQC A Quality Control tool for High Throughput Sequence Data”. Åtkomstdatum 07 april 2022. https://www.bioinformatics.babraham.ac.uk/projects/fastqc/.
+
+(2) Lecture 220330_Assembly2_Lisa-3, Lisa Klasson, 2022-03-30
