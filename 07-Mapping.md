@@ -7,6 +7,7 @@ For the mapping I used the pre trimmed RNA reads provided in the folder of rawda
 
 I constructed two scripts to perform the mapping. The first was a script for constructing index files which bwa needs for constructing the mapping process mem itself. This was simply done by running index as the file containing the contigs, the annotation. Furtheron, another script constructed the mapping by taking the trimmed RNA reads and the index files as input and the output was five bam files which contains the RNA mapped onto the DNA.
 
+# Results and discussion
 
 ## Questions
 What percentage of your reads map back to your contigs? Why do you think that is? 
@@ -24,5 +25,7 @@ Do you see big differences between replicates?
 
 
 ***
+# References
+
 (1) ”bwa.1”. Recieve date 19 april 2022. http://bio-bwa.sourceforge.net/bwa.shtml#2.
 
