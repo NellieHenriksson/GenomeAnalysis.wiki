@@ -1,7 +1,7 @@
 To do's
 
 do another assembly using other tool to compare?
-add references for lectures
+
 
 deeper anlaysis could be:
 
