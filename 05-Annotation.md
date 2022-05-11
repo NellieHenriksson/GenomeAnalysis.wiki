@@ -22,6 +22,20 @@ A selection from the features found follows
 * > CDS on position 843:2048 is an L-methionine gamma-lyase which was found by prodigal in prokka. It was found to be similar to a sequence in UniprotKB called P13254.
 * > A nitrogen regulatory protein P-II 1 was revield on the gene glnB_1 position 6111:6449 which is an example of what can be of interest in metabolic studies as the study by Christel et al. 2017 when one is interested in the environment adaption of a prokaryote. 
 
+# Extra: Annotation refinement using prokka with reference
+## Method
+To run the analysis the script ran for the annotation above has been modified. The option --proteins has been added which sends with a reference proteome to be used by the software in the analysis. I have used a proteome from Uniptrot proteome database named Leptospirillum ferriphilum (strain ML-04). (ref)
+## Results and discussion
+Several of the genes that were asigned hypothetical proteins has now been detected. Several of the hypothetical proteins is instead detected as Ammonium transporter as well as copper transporters. Many are still descrived as "putative" but at least there is more information of what the gene probably does. More iron and sulfur clusters has been detected as well. The output was found in the outputfile of the run (.tsv) and compared with that of the prior annotation without a reference.  
+
+# Extra: Annotation using EggNOG-mapper
+## Method
+An online version of EggNOG-mapper has been used for functional annotation. It was run specifying genomic data and sending in the feature file (output of annotation in prokka), the rest was ran using default values.
+
+## Results and discussion
+The output is stored as a csv file in code chapter. 
+The results gave a lot of information about the function of each gene. Description as well as COG categories was provided for all different 
+
 ## Questions
 What types of features are detected by the software? Which ones are more reliable a priori?  
 
@@ -62,3 +76,5 @@ How comparable are the results obtained from two different structural annotation
 (6) Lecture "Comparative genomics in microbes", Lionel Guy, 2022-05-10.
 
 (7) Lecture "220420_Annotation_Lisa", Lisa Klasson, 2022-04-20.
+
+(ref) Mi, Shuang, Jian Song, Jianqun Lin, Yuanyuan Che, Huajun Zheng, och Jianqiang Lin. ”Complete Genome of Leptospirillum Ferriphilum ML-04 Provides Insight into Its Physiology and Environmental Adaptation”. The Journal of Microbiology 49, nr 6 (december 2011): 890–901. https://doi.org/10.1007/s12275-011-1099-9.
