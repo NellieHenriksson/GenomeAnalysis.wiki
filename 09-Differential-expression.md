@@ -3,12 +3,14 @@ Differential expression using Deseq2
 I have used a manual to run the differential expression analysis (1).
 
 # Results and discussion
-MA plot of foldchange over the mean of normalized counts.
+In figure all genes are visible as dots. If a sample is from an environment with minerals the genes are at one side of the middle line and the otherway around is true for the continious.
+
 ![2022 05 03foldchange counts](https://user-images.githubusercontent.com/98015150/166466021-08343827-9294-4f32-ab85-98ee32a300ba.jpg)
+Figure 1. MA plot of foldchange over the mean of normalized counts.
 
-Plot count
+In figure 2 it is presented that continious group of 3 genes are highly expressed where as for the mineral group the two genes are low expressed ones.
 ![2022 05 02 plotscount](https://user-images.githubusercontent.com/98015150/166466502-0ed67189-8c8d-4052-8129-627df4303d84.jpg)
-
+Figure 2. Plot count
 ## Questions
 If your expression results differ from those in the published article, why could it be?  
 
