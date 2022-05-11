@@ -40,7 +40,9 @@ One could also use comparative genomics. As an example, let us say that there is
 
 How can you evaluate the quality of the obtained functional annotation? 
 
-The results of the annotation that I have performed will be evaluated using blast where I will investigate what genomes the annotation matches with. Also, it could be evaluated using studies of synteny, by comparing the genome with other genomes and looking at conserved regions. From this conlusions can be made upon duplication or speciation events to validate on a common ancestor and see if functions have been conserved. 
+One can evaluate the annotation based on quality metrics. BUSCO scores could be used to acess the completeness score which indicates quality. If the annotation has low coverage, many genes that are only partialy coding or frameshifts are detected this is an indication of poor quality. (7)
+
+The results of the annotation that I have performed will be further investigated using blast to see what genomes the annotation matches with. Also, it could be evaluated using studies of synteny, by comparing the genome with other genomes and looking at conserved regions. From this conlusions can be made upon duplication or speciation events to validate on a common ancestor and see if functions have been conserved. (7)
 
 How comparable are the results obtained from two different structural annotation softwares? 
 
@@ -57,5 +59,6 @@ How comparable are the results obtained from two different structural annotation
 
 (5) Seemann, Torsten. ”Prokka: rapid prokaryotic genome annotation”. Bioinformatics 30, nr 14 (15 juli 2014): 2068–69. https://doi.org/10.1093/bioinformatics/btu153.
 
-(6) Lecture "Comparative genomics in microbes", Lionel Guy, 2022-05-10
+(6) Lecture "Comparative genomics in microbes", Lionel Guy, 2022-05-10.
 
+(7) Lecture "220420_Annotation_Lisa", Lisa Klasson, 2022-04-20.
