@@ -34,7 +34,7 @@ An online version of EggNOG-mapper has been used for functional annotation. It w
 
 ## Results and discussion
 The output is stored as a csv file in code chapter. 
-The results gave a lot of information about the function of each gene. Description as well as COG categories was provided for all different 
+The results gave a lot of information about the function of each gene. Description as well as COG categories was provided for all. As compared to the prokka annotation without a reference there are less hypothetical proteins detected and more detceted functions.  
 
 ## Questions
 What types of features are detected by the software? Which ones are more reliable a priori?  
@@ -59,7 +59,7 @@ One can evaluate the annotation based on quality metrics. BUSCO scores could be 
 The results of the annotation that I have performed will be further investigated using blast to see what genomes the annotation matches with. Also, it could be evaluated using studies of synteny, by comparing the genome with other genomes and looking at conserved regions. From this conlusions can be made upon duplication or speciation events to validate on a common ancestor and see if functions have been conserved. (7)
 
 How comparable are the results obtained from two different structural annotation softwares? 
-
+If comparing the two that I used (EggNOG-mapper and prokka) there are some differences when analysing the output. For starters the output from EggNOG-mapper comes in COG categories where as prokka gives a short description for each. Over all my experience is that eggnog-mapper gives more information about function, it allows you to redirect in the online tool and you can see which family the protein belongs to and redirects you to pfam where you can read more about a certain protein etcetera. Using prokka the results are shown with locus tags which is different from Egg-NOG-mapper and this makes it difficult to compare the results to eachother.
 
 ***
 # References
