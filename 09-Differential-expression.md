@@ -11,6 +11,8 @@ Figure 1. MA plot of foldchange over the mean of normalized counts.
 In figure 2 it is presented that continious group of 3 genes are highly expressed where as for the mineral group the two genes are low expressed ones. This result is shown for one gene as indicated in the plot.
 ![2022 05 02 plotscount](https://user-images.githubusercontent.com/98015150/166466502-0ed67189-8c8d-4052-8129-627df4303d84.jpg)
 Figure 2. Plot count
+
+
 ## Questions
 If your expression results differ from those in the published article, why could it be?  
 
