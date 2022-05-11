@@ -25,7 +25,7 @@ A selection from the features found follows
 ## Questions
 What types of features are detected by the software? Which ones are more reliable a priori?  
 
-Prokka detects gene models, tRNA, tmRNA, rRNA, genes, repeated regions and signal peptides. It’s more reliable for rRNA and tRNA because these regions are highly conserved. 
+Prokka detects CDS, tRNA, tmRNA, rRNA and CRISPR as seen in the results above. It’s probably more reliable for rRNA and tRNA because these regions are highly conserved. 
 
 How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ? 
 
@@ -34,6 +34,9 @@ Why is it more difficult to do the functional annotation in eukaryotic genomes?
 The annotation process of eukaryotic genomes is more complicated because they genome contains repetitive sequences (3). In eukaryotes genes are not as often occurring along the genome (they are fewer) and also there are introns appearing. This together makes it more difficult to annotate eukaryotic genome.(4) 
 
 How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem? 
+
+In the  summary output there is no information about how many hypothetical proteins there is. However, when looking in other outputfiles such as the .faa it is seen that there are many hypothetical proteins detected. When prokka does not find any matches when comparing the sequence with sequences on the searched databases it will label the sequence as a hypothetical protein (5). When searching for hits in databases a default e value is given (5), maybe one way to tackle the problem could be to change the default e value when searching to get matches.
+One could also use comparative genomics. As an example, let us say that there is one unknown hypothetical protein in a cluster of known proteins and we compare this to sequences where all proteins are known and is similar to the cluster we are interested in. Then we can assume that the hypothetical protein of interest is the same as the one that the other sequences have on the corresponding position. (6)
 
 How can you evaluate the quality of the obtained functional annotation? 
 
@@ -45,8 +48,14 @@ How comparable are the results obtained from two different structural annotation
 ***
 # References
 (1) 220419_Annotation_Lisa lecture in Genome Analysis, Uppsala University 2022.
+
 (2) ”Galaxy Training: Genome Annotation with Prokka”. Åtkomstdatum 21 april 2022. https://training.galaxyproject.org/training-material/topics/genome-annotation/tutorials/annotation-with-prokka/tutorial.html.
 
 (3) Humann, Jodi L., Taein Lee, Stephen Ficklin, och Dorrie Main. ”Structural and Functional Annotation of Eukaryotic Genomes with GenSAS”. I Gene Prediction: Methods and Protocols, redigerad av Martin Kollmar, 29–51. Methods in Molecular Biology. New York, NY: Springer, 2019. https://doi.org/10.1007/978-1-4939-9173-0_3.
 
 (4) ”Next-generation genome annotation: we still struggle to get it right | Genome Biology | Full Text”. Åtkomstdatum 07 april 2022. https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1715-2.
+
+(5) Seemann, Torsten. ”Prokka: rapid prokaryotic genome annotation”. Bioinformatics 30, nr 14 (15 juli 2014): 2068–69. https://doi.org/10.1093/bioinformatics/btu153.
+
+(6) Lecture "Comparative genomics in microbes", Lionel Guy, 2022-05-10
+
