@@ -7,7 +7,7 @@ Quast and mummerplot  was used to evaluate the quality of the assembly. To run t
 ### Mummerplot
 For mummerplot -b was specified to compute both forward and reverse complement strands. The output was a mums file which contained the information needed to retrieve a plot. The plot was visualized using gnuplot. -mum was also specified to compute unique matches in reference and query. (2)
 
-### Quast
+### Extra: Quast
 --gene-finding was specified to predict genes without knowing the annotated positions. -t was specified to restrict maximum number of threads to 2. (1)
 
 # Results and discussion
