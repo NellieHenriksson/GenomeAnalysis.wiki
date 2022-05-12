@@ -1,8 +1,31 @@
 Differential expression using Deseq2
 # Method
-I have used a manual to run the differential expression analysis (1).
+
+I performed a differential expression gene analysis to detect differentaly expressed genes in the two culture types which I refer to as mineral and continious. Continious being the L. ferriphilium grown in an environment where ferrous iron was present. Mineral being the cells that were grown in an environment containing chalcopyrite. 
+
+I have used a manual to run the differential expression analysis (1). Deseq2 was used for the analysis and the coding was made using R scripting. As input deseq2 needed the samplefiles which was the output from the analysis in Htseq. These files contain two columns; one with the gene id's and one with the number of reads asociated with that gene (read counts). In total five text files were available. Three of the files representing the continious condition and two for the mineral condition. WHich file that corresponded to each culture condition was specified in the R script. 
+
+The information about readcounts was put into a sample table containing all of the five files informations combined in one table before deseq2 could be run. 
+Pre filtering was performed to filter away genes that had a low read count in the Htseq analysis. 
+
+Deseq2 calculated log2fold changes and p values of not adjusted and adjusted sort. The log2fold change is to be interpreted as: `log2 foldchange = continuous/mineral`. So that when the log fold change is positive this indicates that the L.ferriphilum grown in the continuos environment has a higher expression of that specific gene. Where as, if the log fold change is negative it is the other way around.
 
 # Results and discussion
+The table below shows some of the 
+
+Table 1
+![2022 05 12_table](https://user-images.githubusercontent.com/98015150/168078443-7cd78bcf-d205-4f6c-84d6-030dec6136f3.jpg)
+
+In the table below the log fold change (LFC) show that the quantiy of gene expression for the continious group compared to the mineral group is upregulated for 15% (385) of the genes, as is it downregulated for 15% (378) of the genes too. The total amount of genes presented in the summary corresponds to 2554, which met the criteria of a p-value below 0.1. It is shown that for 50 genes the read counts were to low. There are no outliers.
+
+Table 2
+![2022 05 12_pvalue0 1](https://user-images.githubusercontent.com/98015150/168078241-d58c3b8e-bc18-421c-8c6b-2418f8313c68.jpg)
+
+From the above, one can conclude that there are for sure differences in gene expression between L.ferriphilium exposed to ferrous iron compared to chalcopyrite in their surroundings.
+
+
+
+
 In figure all genes are visible as dots. If a sample is from an environment with minerals the genes are at one side of the middle line and the otherway around is true for the continious.
 
 ![2022 05 03foldchange counts](https://user-images.githubusercontent.com/98015150/166466021-08343827-9294-4f32-ab85-98ee32a300ba.jpg)
