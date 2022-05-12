@@ -32,3 +32,9 @@ ANGAOLMJ_00584  177355 - Chaperonin GroEL
 ANGAOLMJ_02319  46464 3D-(3,5/4)-trihydroxycyclohexane-1,2-dione hydrolase
 
 `ERR2036633` -continous
+
+
+
+
+
+in study they find higher gene expressson for oxidative stree respons genes. As did i find cbb3 in coninuous culture increased.
