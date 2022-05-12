@@ -26,7 +26,7 @@ Table 2
 From the above, one can conclude that there are for sure differences in gene expression between L.ferriphilium exposed to ferrous iron compared to chalcopyrite in their surroundings.
 
 
-In figure all genes are visible as dots. If a sample is from an environment with minerals the genes are at one side of the middle line and the otherway around is true for the continious. The grey dots are genes that show of no differential expression. The blue dots above the middle line (positive log fold change) show upregulation in differential expression and the blue ones below the line show downregulation in differential gene expression.
+In figure all genes are visible as dots. If a sample is from an environment with minerals the genes are at one side of the middle line and the otherway around is true for the continious. The grey dots are genes that show of no differential expression. The blue dots above the middle line (positive log fold change) show upregulation in differential expression and the blue ones below the line show downregulation in differential gene expression. (2) for intepretation fo plot.
 
 ![2022 05 03foldchange counts](https://user-images.githubusercontent.com/98015150/166466021-08343827-9294-4f32-ab85-98ee32a300ba.jpg)
 Figure 1. MA plot of foldchange over the mean of normalized counts.
@@ -53,3 +53,5 @@ What would you do to increase the statistical power of you expression analysis?
 ***
 # References
 (1) Bioconducter, htseq-count input, Website http://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html, fetched 2022-05-03
+
+(2) ”DESeq2”. Åtkomstdatum 12 maj 2022. https://bioconductor.org/packages/devel/bioc/vignettes/Glimma/inst/doc/DESeq2.html.
