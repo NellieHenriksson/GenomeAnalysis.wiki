@@ -10,7 +10,8 @@ Pre filtering was performed to filter away genes that had a low read count in th
 
 Deseq2 calculated log2fold changes and p values of not adjusted and adjusted sort. The log2fold change is to be interpreted as: `log2 foldchange = continuous/mineral`. So that when the log fold change is positive this indicates that the L.ferriphilum grown in the continuos environment has a higher expression of that specific gene. Where as, if the log fold change is negative it is the other way around.
 
-To visualize the results I have used MAplot. It's a function available ind DEseq2 which visualizes the log2 fold changes over the mean of normalized read counts. 
+To visualize the results I have used MAplot. It's a function available ind DEseq2 which visualizes the log2 fold changes over the mean of normalized read counts. I have also made a plot counts analysis where the results from the gene with the smallest p value has been visualized.
+
 
 # Results and discussion
 The table below shows a part of the results from the differential expression analysis. For each gene id the quantiy of change in gene expression between the two cultures are shown. To the right the pvalue as well as adjusted p value is specified for both. The p values can be used to investigate how statistically significant the result is.
@@ -25,13 +26,12 @@ Table 2
 
 From the above, one can conclude that there are for sure differences in gene expression between L.ferriphilium exposed to ferrous iron compared to chalcopyrite in their surroundings.
 
-
-In figure all genes are visible as dots. If a sample is from an environment with minerals the genes are at one side of the middle line and the otherway around is true for the continious. The grey dots are genes that show of no differential expression. The blue dots above the middle line (positive log fold change) show upregulation in differential expression and the blue ones below the line show downregulation in differential gene expression. (2) for intepretation fo plot.
+In figure 1 all genes are visible as dots. If a sample is from an environment with minerals the genes are at one side of the middle line and the otherway around is true for the continious. The grey dots are genes that show of no differential expression. The blue dots above the middle line (positive log fold change) show upregulation in differential expression and the blue ones below the line show downregulation in differential gene expression. (2) for intepretation fo plot.
 
 ![2022 05 03foldchange counts](https://user-images.githubusercontent.com/98015150/166466021-08343827-9294-4f32-ab85-98ee32a300ba.jpg)
 Figure 1. MA plot of foldchange over the mean of normalized counts.
 
-In figure 2 it is presented that continious group of 3 genes are highly expressed where as for the mineral group the two genes are low expressed ones. This result is shown for one gene as indicated in the plot.
+In figure 2 it is presented that continious group of 3 genes are highly expressed where as for the mineral group the two genes are low expressed ones. This result is shown for the gene with the lowest adjusted pvalue, as indicated in the plot.
 ![2022 05 02 plotscount](https://user-images.githubusercontent.com/98015150/166466502-0ed67189-8c8d-4052-8129-627df4303d84.jpg)
 Figure 2. Plot count
 
