@@ -36,6 +36,25 @@ In figure 2 it is presented that continious group of 3 genes are highly expresse
 ![2022 05 02 plotscount](https://user-images.githubusercontent.com/98015150/166466502-0ed67189-8c8d-4052-8129-627df4303d84.jpg)
 Figure 2. Plot count
 
+### Comparing with genes found in study
+
+### Biofilm formation
+![c-di-gmp](https://user-images.githubusercontent.com/98015150/168297392-2e1b2cfd-aaa9-4339-87f0-5e197621a72f.jpg)
+
+### nitrate transporter
+![nasa](https://user-images.githubusercontent.com/98015150/168297416-2bde486d-f825-422f-96a6-14231f15fed4.jpg)
+
+### cysteine desulfurase synthase
+
+![nifs](https://user-images.githubusercontent.com/98015150/168297431-2a97cd11-e23b-4ed1-89d5-069e7ae84588.jpg)
+
+### ferric uptake regulation protein
+
+![fur](https://user-images.githubusercontent.com/98015150/168297434-2d017786-c98f-45b6-89e6-c2388b6b7b2a.jpg)
+
+### mobility flim gene
+![mobility](https://user-images.githubusercontent.com/98015150/168297457-2c994969-36ed-4b5e-97a4-03f91c9a3044.jpg)
+
 
 ## Questions
 If your expression results differ from those in the published article, why could it be?  
