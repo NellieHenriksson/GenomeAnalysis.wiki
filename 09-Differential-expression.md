@@ -45,10 +45,13 @@ How do the different samples and replicates cluster together?
 What effect and implications has the p-value selection in the expression results? 
 
 What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant? 
-
+The q-value is a natural Bayesian analogue to the p-value and serves as a way of error testing a result, also described as a value which measures the strength of an observation as compared to the p value (3). I would use the p-value to determine the statistical significance since it either confirms or reject the nullhypothesis.
+ 
 Do you need a normalization step? What would you normalize against? Does DESeq do it? 
+Deseq uses a normalization step. The raw counts from htseq needs to be normalized so that the gene expression estimates can be interpreted/analysed in a good way. Deseq normalizes the raw count to enable comparsion of different expression levels between the different cultures; mineral and continious (in this case). The normalization is made against a pseudoreference wich is caluculated based on mean values of the different samples on the gene. (4) 
 
 What would you do to increase the statistical power of you expression analysis? 
+A lower p value increase the significance of the result. 
 
 
 ***
@@ -56,3 +59,8 @@ What would you do to increase the statistical power of you expression analysis?
 (1) Bioconducter, htseq-count input, Website http://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html, fetched 2022-05-03
 
 (2) ”DESeq2”. Åtkomstdatum 12 maj 2022. https://bioconductor.org/packages/devel/bioc/vignettes/Glimma/inst/doc/DESeq2.html.
+
+(3) Storey, John D. ”The positive false discovery rate: a Bayesian interpretation and the q-value”. The Annals of Statistics 31, nr 6 (december 2003): 2013–35. https://doi.org/10.1214/aos/1074290335.
+
+(4) Piper, Meeta Mistry, Radhika Khetani, Mary. ”Count Normalization with DESeq2”. Introduction to DGE - ARCHIVED, 26 april 2017. https://hbctraining.github.io/DGE_workshop/lessons/02_DGE_count_normalization.html.
+
