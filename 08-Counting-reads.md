@@ -8,6 +8,37 @@ I sepcified the format to bam (-f), that the reads should be overlaped to featur
 # Results and discussion
 The output from each run is a texfile containing the id's of each gene/sequence investigated together with a number representing how many reads were identified on that gene. The number of reads for the genes varies a lot, some genes has no reads and some has over 200. The number of reads per gene doesn't neccesariy say that much about converage because the length is not specified, neither do one at this point know if there is dupplication of reads causing it to be accounted for several times insted of just once. Neither can one say if the number of read is due to expression level. In the event of a gene having 0 reads, I would argue this would be due to it not expressing anyhting. 
 
+Below I present the gene id's with highest count and the description associated to the particulare gene as indicated by prokka analysis.
+
+### Continious culture
+3 read count files  represents the continious culture. 
+
+`ANGAOLMJ_00144 - COG1032 Bacteriochlorophyllide d C-12(1)-methyltransferase`
+`ANGAOLMJ_00302 - succinyl coa synthease`
+`ANGAOLMJ_00304 - aconitate hydratase`
+`ANGAOLMJ_00369 - aconitate hydratase`
+`ANGAOLMJ_00658 - Tyrosine recombinase XerC`
+`ANGAOLMJ_00661 - COG0542 Negative regulator of genetic competence ClpC/MecB`
+`ANGAOLMJ_01263 - cbb3 typ cytochrome oxidase, subunit c`
+`ANGAOLMJ_01603 - cbb3 tyoe chromosome type oxidase to expressed`
+`ANGAOLMJ_01848 - cythochrome c class 1`
+`ANGAOLMJ_02412 - Threonine-tRNA ligase`
+
+### Mineral culture
+2 read count files represents the mineral culture.
+
+`ANGAOLMJ_02328  SsrA-binding protein `
+`ANGAOLMJ_02319  3D-(3,5/4)-trihydroxycyclohexane-1,2-dione hydrolase`
+`ANGAOLMJ_02318  Ketol-acid reductoisomerase (NADP(+)) `
+`ANGAOLMJ_02228  Pyruvate ferredoxin oxidoreductase `
+`ANGAOLMJ_02156  ResB protein required for cytochrome c biosynthesis `
+`ANGAOLMJ_01848  Cytochrome c class I`
+`ANGAOLMJ_00698  Isocitrate dehydrogenase (NAD+)`
+`ANGAOLMJ_00584  Chaperonin GroEL`
+`ANGAOLMJ_02328  SsrA-binding protein`
+`ANGAOLMJ_02319  3D-(3,5/4)-trihydroxycyclohexane-1,2-dione hydrolase`
+
+To further investigate how gene expression varies between samples the expression analysis in Deseq must be performed. The results above can to some extent indicate which genes are more highly expressed in the specific culture but to compare between the mineral and continious culture futher analysis must be done. 
 
 ## Questions
 What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed? 
