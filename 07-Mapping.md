@@ -1,7 +1,7 @@
 # Method
-RNA mapping to assembly using BWA
+RNA mapping to assembly using BWA was performed so that I could determine
 
-The reads that I am using has a length of approximately 126 bp. I have chosen to used bwa mem accordingly. The command mem uses seeding alignments and extends these using a smith waterman algorithm which is supposed to be a better option for reads between 70 and 1Mbp than other algorithms in the bwa package which is better with shorter reads. (1)
+The reads that I am using has a length of approximately 126 bp. I have chosen to use bwa mem accordingly. The command mem uses seeding alignments and extends these using a smith waterman algorithm which is supposed to be a better option for reads between 70 and 1Mbp than other algorithms in the bwa package which is better with shorter reads. (1)
 
 For the mapping I used the pre trimmed RNA reads provided in the folder of rawdata. Hence, not the reads that I got using trimmomatic myself. Instead of saving sam files as output I recieve the output files as bam format. 
 
@@ -10,12 +10,8 @@ I constructed two scripts to perform the mapping. The first was a script for con
 # Results and discussion
 
 ## Questions
-What percentage of your reads map back to your contigs? Why do you think that is? 
-I should look at files given from bwa, maybee index
-
 What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects? 
 
-What percentage of reads map to genes? 
 
 How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping? 
 
