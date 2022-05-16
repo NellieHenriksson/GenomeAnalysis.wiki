@@ -15,7 +15,7 @@ The reults were 12 files. gff and gbk file which contained the features but in d
 * tRNA: 48
 * tmRNA: 1
 
-The faa file contained the protein sequence which were present in the annotation and an ffn file containing the nucleotide sequences of the annotation was also provided.
+The faa file contained the protein sequence which were present in the annotation and an ffn file containing the nucleotide sequences of the annotation was also provided. The tsv filed contained gene id's and CDS with corresponding description. Many of the descriptions stated "hypotheical protein".
 
 A selection from the features found follows
 * > One tmRNA was found on the ssrA gene. the tmRNA is a transfer messenger RNA.
@@ -26,7 +26,7 @@ A selection from the features found follows
 ## Method
 To run the analysis the script ran for the annotation above has been modified. The option --proteins has been added which sends with a reference proteome to be used by the software in the analysis. I have used a proteome from Uniptrot proteome database named Leptospirillum ferriphilum (strain ML-04). (ref)
 ## Results and discussion
-Several of the genes that were asigned hypothetical proteins has now been detected. Several of the hypothetical proteins is instead detected as Ammonium transporter as well as copper transporters. Many are still descrived as "putative" but at least there is more information of what the gene probably does. More iron and sulfur clusters has been detected as well. The output was found in the outputfile of the run (.tsv) and compared with that of the prior annotation without a reference.  
+Several of the genes that were asigned hypothetical proteins has now been detected. Several of the hypothetical proteins is instead detected. Many are still descrived as "putative" but at least there is more information of what the gene probably does. More iron and sulfur clusters has been detected as well. The output was found in the outputfile of the run (.tsv) and compared with that of the prior annotation without a reference.  
 
 # Extra: Annotation using EggNOG-mapper
 ## Method
