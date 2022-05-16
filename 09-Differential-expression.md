@@ -19,7 +19,7 @@ The table below shows a part of the results from the differential expression ana
 Table 1
 ![2022 05 12_table](https://user-images.githubusercontent.com/98015150/168078443-7cd78bcf-d205-4f6c-84d6-030dec6136f3.jpg)
 
-In the table below the log fold change (LFC) show that the quantiy of gene expression for the mineral group compared to the continous group is upregulated for 15% (385) of the genes, as is it downregulated for 15% (378) of the genes too. The total amount of genes presented in the summary corresponds to 2554, which met the criteria of a p-value below 0.1. It is shown that for 50 genes the read counts were to low. There are no outliers. There were 763 adjusted p values less than 0.1. 
+In the table below the log fold change (LFC) show that the quantiy of gene expression for the mineral group compared to the continous group is upregulated for 15% (385) of the genes, as is it downregulated for 15% (378) of the genes too. It is shown that for 50 genes the read counts were to low. There are no outliers. There were 763 adjusted p values less than 0.1. 
 
 Table 2
 ![2022 05 12_pvalue0 1](https://user-images.githubusercontent.com/98015150/168078241-d58c3b8e-bc18-421c-8c6b-2418f8313c68.jpg)
@@ -36,40 +36,55 @@ In figure 2 it is presented that continious group of 3 genes are highly expresse
 ![2022 05 02 plotscount](https://user-images.githubusercontent.com/98015150/166466502-0ed67189-8c8d-4052-8129-627df4303d84.jpg)
 Figure 2. Plot count
 
-### Comparing with genes found in study
+## Comparing with genes found in study
 
 ### Biofilm formation
 ![c-di-gmp](https://user-images.githubusercontent.com/98015150/168297392-2e1b2cfd-aaa9-4339-87f0-5e197621a72f.jpg)
 
+Figure 3
+
+In the study it is described that biofilm formation on surfaces is crucial for biomining and thus is it expected that aspecially the mineral culture possesses such characterisations. c-di-GMP is a gene responsible for formation (involving chemotaxis and mobility) of the biofilm through signaling from this gene (3). My results indicate that the gene is highly expressed in the genome of the mineral culture judgning from figure 3. This can be ovserved since the two dots representing the gene expression of the mineral culture is remarkably higher then that of the continious culture. 
+
 ### nitrate transporter
 ![nasa](https://user-images.githubusercontent.com/98015150/168297416-2bde486d-f825-422f-96a6-14231f15fed4.jpg)
 
-### cysteine desulfurase synthase
+Figure 4.
 
-![nifs](https://user-images.githubusercontent.com/98015150/168297431-2a97cd11-e23b-4ed1-89d5-069e7ae84588.jpg)
+naSA is a nitrite and nitrate transporter present which was investigated in the study (3). In the study they found a small number of counts for this and that is confimred in figure 4 where the number of reads is less than 35 for both cultures.
 
 ### ferric uptake regulation protein
 
 ![fur](https://user-images.githubusercontent.com/98015150/168297434-2d017786-c98f-45b6-89e6-c2388b6b7b2a.jpg)
 
-### mobility flim gene
+Figure 5.
+
+Fur is a family of transcriptional regulators which affect the oxidative stress response. The oxidative stress respones is of importance when it comes to metal homeostasis and it has been foud that fur genes are highly expressed in cultures grown in an evironment rich in iron (3). As the continious group is exposed to iron one could therefor expect the continious culture to have a higher expression of such genes, and that seems to be the case judging from figure 5. In the study the genes related to oxidative stress response is shown to be more expressed than those in the mineral culture (3). Hence, the result I recieved agrees well with the overall results on this topic (oxidative stress response) in the study.
+
+### Mobility flim gene
 ![mobility](https://user-images.githubusercontent.com/98015150/168297457-2c994969-36ed-4b5e-97a4-03f91c9a3044.jpg)
 
+Figure 6.
+
+The results obtained regarding the gene expression of the flim gene is somewhat diverse for the continious group. Figure 6 shows that one of the files representing the continious group has over 200 reads mapping back to it, similar to the results for the mineral culture. The two remaining dots representing the continious group is remarkably different and the count of reads is less than 150. In the study the flim gene was not found together with the rest of the genes involved in flagellar motility system, instead it was detected at a different region on the chromosome (3). 
 
 ## Questions
-If your expression results differ from those in the published article, why could it be?  
-
 How do the different samples and replicates cluster together? 
 
 What effect and implications has the p-value selection in the expression results? 
 
-What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant? 
-The q-value is a natural Bayesian analogue to the p-value and serves as a way of error testing a result, also described as a value which measures the strength of an observation as compared to the p value (3). I would use the p-value to determine the statistical significance since it either confirms or reject the nullhypothesis.
+The p-value determines the false positive rate (4). If I lower the p-value I increase how significant the expression of genes has to differentiate between the continious culture and the mineral culture. In other words I allow fewer false positives. Therfor when the pvalue decrease the number of hits will to decrease. 
+
+What is the q-value and how does it differ from the p-value? 
+
+Which one should you use to determine if the result is statistically significant? 
+The q-value is a natural Bayesian analogue to the p-value and serves as a way of error testing a result, also described as a value which measures the strength of an observation as compared to the p value (5). I would use the p-value to determine the statistical significance since it either confirms or reject the nullhypothesis.
  
 Do you need a normalization step? What would you normalize against? Does DESeq do it? 
-Deseq uses a normalization step. The raw counts from htseq needs to be normalized so that the gene expression estimates can be interpreted/analysed in a good way. Deseq normalizes the raw count to enable comparsion of different expression levels between the different cultures; mineral and continious (in this case). The normalization is made against a pseudoreference wich is caluculated based on mean values of the different samples on the gene. (4) 
+
+Deseq uses a normalization step. The raw counts from htseq needs to be normalized so that the gene expression estimates can be interpreted/analysed in a good way. Deseq normalizes the raw count to enable comparsion of different expression levels between the different cultures; mineral and continious (in this case). The normalization is made against a pseudoreference wich is caluculated based on mean values of the different samples on the gene. (6) 
 
 What would you do to increase the statistical power of you expression analysis? 
+
 A lower p value increase the significance of the result. 
 
 
@@ -79,7 +94,14 @@ A lower p value increase the significance of the result.
 
 (2) ”DESeq2”. Åtkomstdatum 12 maj 2022. https://bioconductor.org/packages/devel/bioc/vignettes/Glimma/inst/doc/DESeq2.html.
 
-(3) Storey, John D. ”The positive false discovery rate: a Bayesian interpretation and the q-value”. The Annals of Statistics 31, nr 6 (december 2003): 2013–35. https://doi.org/10.1214/aos/1074290335.
+(3) Christel, Stephan, Malte Herold, Sören Bellenberg, Mohamed El Hajjami, Antoine Buetti-Dinh, Igor V. Pivkin, Wolfgang Sand, Paul Wilmes, Ansgar Poetsch, och Mark Dopson. ”Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT”. Applied and Environmental Microbiology 84, nr 3 (17 januari 2018): e02091-17. https://doi.org/10.1128/AEM.02091-17.
 
-(4) Piper, Meeta Mistry, Radhika Khetani, Mary. ”Count Normalization with DESeq2”. Introduction to DGE - ARCHIVED, 26 april 2017. https://hbctraining.github.io/DGE_workshop/lessons/02_DGE_count_normalization.html.
+(4)Jafari, Mohieddin, och Naser Ansari-Pour. ”Why, When and How to Adjust Your P Values?” Cell Journal 20, nr 4 (januari 2019): 604–7. https://doi.org/10.22074/cellj.2019.5992.
+
+
+(5) Storey, John D. ”The positive false discovery rate: a Bayesian interpretation and the q-value”. The Annals of Statistics 31, nr 6 (december 2003): 2013–35. https://doi.org/10.1214/aos/1074290335.
+
+(6) Piper, Meeta Mistry, Radhika Khetani, Mary. ”Count Normalization with DESeq2”. Introduction to DGE - ARCHIVED, 26 april 2017. https://hbctraining.github.io/DGE_workshop/lessons/02_DGE_count_normalization.html.
+
+
 
