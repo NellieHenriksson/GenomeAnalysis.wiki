@@ -1,7 +1,7 @@
 ## Method
 A homology search was carried out to investigate how similar the annotated genome of Leptospirillum ferriphilum was to the reference genome of Leptospirillum ferriphilum. To investigate the relation I used blastn; a program provided by BLAST, it takes the nucleotide query (annotated genome) and a reference genome and search agianst the nucletotide database (1). In the script I specified which parameters I thought were of interest in my analysis (see figure 1). 
 
-To visulaize synteny I used act. Act is a tool provided by artemis which takes the reference sequence, they annotated sequence (.fsa) and a comparsion file (the blastn output) as inputs. Act was ran in an interactive session in uppmax by importing artmeis and act through bioinfo-tools. 
+To visulaize synteny I used act. Act is a tool provided by artemis which takes the reference sequence, they annotated sequence (.fsa) and a comparsion file (the blastn output) as inputs. Act was ran in an interactive session in uppmax by importing artmeis from bioinfo-tools and running act. 
 
 ## Results and discussion
 
