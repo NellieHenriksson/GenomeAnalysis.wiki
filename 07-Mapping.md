@@ -25,7 +25,6 @@ How many reads do not map to genes? What does that mean? How does that relate to
 
 What do you interpret from your read coverage differences across the genome? 
 
-
 Do you see big differences between replicates? 
 The differences observed is that a larger percentage of the continious culture map back to the reference. As discussed earlier this can be a consequence of having reads with less quality for the mineral samples as compared to the continious samples. 
 
