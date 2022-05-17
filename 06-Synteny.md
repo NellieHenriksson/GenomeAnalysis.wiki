@@ -12,11 +12,10 @@ Figure 1
 
 The output of the blastsearch gave information about the homology with the following headlines;"6 qseqid sseqid pident qlen length qstart qend sstart send" 
 
-The figure below, figure 2, was provided using artemis. This was used to analyse the synteny between the reference genome and the annotated genome. The provided reference file of L.ferriphilium and the annotated genome shown as tig00000003. What can be seen here is that the two sequences has preserved formation. Red colour marks when the structure of genes is conseved/the same between the sequences and the blue colour indicate that there is variation between the structure in the two, this variation can be due to transposable elements to mention an example. The reason that the "stripes" are diagonal and not straight longitude is that the ORI is on different places between the two sequences which results in this observation.
+The figure below, figure 2, was provided using artemis. This was used to analyse the synteny between the reference genome and the annotated genome. The provided reference file of L.ferriphilium and the annotated genome shown as tig00000003. What can be seen here is that the two sequences has preserved formation. Red colour marks when the structure of genes is conseved between the sequences and the blue colour indicate that there is variation between the structure in the two. The reason that the "stripes" are diagonal and not straight longitude is that the ORI is on different places between the two sequences which results in this observation.
 ![act](https://user-images.githubusercontent.com/98015150/165523234-f93401bc-65c8-40d5-8add-0464f6ecd706.png)
-Figure 2
+Figure 2 
 
-To summarize 
 
 ## Questions
 How relevant is the output format that you choose? 
