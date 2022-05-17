@@ -25,7 +25,7 @@ The quality assessment of these was performed using quast and mummerplot. For fu
 
 ## Questions
 What information can you get from the plots and reports given by the assembler? 
-From the reports information of the job performed by canu can be detected. One can acess different steps of the process such as when canu performs correction, when it finds overlaps, k-mers, performs the trimming and finally make the assembly. More specifically one can see the occurence of the k-mers in the sequences analysed as well as the length of contigs, sequences and k-mers.
+From the reports information of the job performed by canu can be detected. One can acess different steps of the process such as when canu performs correction, when it finds overlaps, k-mers, performs the trimming and finally make the assembly. More specifically one can see the occurence of the k-mers in the sequences analysed as well as the length of contigs, sequences and k-mers. There are other files such as a file containing the tigs identified and wether or not they were assembled and if bubbles were detected in the structure which is the case for one of the contigs. There are also specific output directories for correction, trimming as well as unitigging where one can acess the files containing information about each subprocess.
 
 What intermediate steps generate informative output about the assembly? 
 
