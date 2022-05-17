@@ -66,6 +66,7 @@ No
 (2) Christel, Stephan, Malte Herold, Sören Bellenberg, Mohamed El Hajjami, Antoine Buetti-Dinh, Igor V. Pivkin, Wolfgang Sand, Paul Wilmes, Ansgar Poetsch, och Mark Dopson. ”Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT”. Applied and Environmental Microbiology 84, nr 3 (17 januari 2018): e02091-17. https://doi.org/10.1128/AEM.02091-17.
 
 (3) [PacBio_Hybrid_Assembly_Practical.pdf](https://github.com/NellieHenriksson/GenomeAnalysis/files/8443189/PacBio_Hybrid_Assembly_Practical.pdf)
+
 (4) Lecture 220329_Assembly1_Lisa, Lisa Klasson, 2022-03-29
 
 (5) cooplab. ”Our Paper: Assemblathon 2 and Pizza”. Haldane’s Sieve (blog), 28 januari 2013. https://haldanessieve.org/2013/01/28/our-paper-making-pizzas-and-genome-assemblies/.
