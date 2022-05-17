@@ -18,9 +18,9 @@ The reults were 12 files. gff and gbk file which contained the features but in d
 The faa file contained the protein sequence which were present in the annotation and an ffn file containing the nucleotide sequences of the annotation was also provided. The tsv filed contained gene id's and CDS with corresponding description. Many of the descriptions stated "hypotheical protein".
 
 A selection from the features found follows
-> One tmRNA was found on the ssrA gene. the tmRNA is a transfer messenger RNA.
-> CDS on position 843:2048 is an L-methionine gamma-lyase which was found by prodigal in prokka. It was found to be similar to a sequence in UniprotKB called P13254.
-> A nitrogen regulatory protein P-II 1 was revield on the gene glnB_1 position 6111:6449 which is an example of what can be of interest in metabolic studies as the study by Christel et al. 2017 when one is interested in the environment adaption of a prokaryote. 
+* One tmRNA was found on the ssrA gene. the tmRNA is a transfer messenger RNA.
+* CDS on position 843:2048 is an L-methionine gamma-lyase which was found by prodigal in prokka. It was found to be similar to a sequence in UniprotKB called P13254.
+* A nitrogen regulatory protein P-II 1 was revield on the gene glnB_1 position 6111:6449 which is an example of what can be of interest in metabolic studies as the study by Christel et al. 2017 when one is interested in the environment adaption of a prokaryote. 
 
 # Extra: Annotation refinement using prokka with reference
 ## Method
