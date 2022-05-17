@@ -34,7 +34,7 @@ How is the quality of the data stored in the FASTQ files? How are paired reads i
 
 The quality is stored after the sequence itself. The row after the +. It is stored as ASCII characters. Each ASCII is a specific code which corresponds to a Q-score. The ASCII code can for example appear as a letter in the FASTQ file.  
 
-Paired reads can be identified if the same ID appears twice in the same file, one being the forward read and one the reverse read.  
+Paired reads can be identified if the same ID appears in the files, one being the forward reads and one the reversed read (read 2). 
 
 How is the quality of your data? 
 
