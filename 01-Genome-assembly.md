@@ -8,20 +8,24 @@ What canu does is that it loads the reads that I spcifed (the DNA raw reads from
 The script assembly.sh has been used for this part. For the job the genomesize was specified to 2.4 m and usegrid = false was specified to restirct canu to work locally.
 
 # Results and discussion
-The output from the assembly is contigs. In total 3 contigs were produced with length and nr of reads as follows:
+The output from the assembly is contigs. In total 3 contigs were produced with length and nuber of reads as follows:
 > tig00000002 len=45038 reads=23
 
 > tig00000003 len=2561111 reads=3532. 
 
 > tig00000004 len=16137 reads=1 - this one is suggested to be a repeat by the software.
 
-In the paper (2) 2 contigs were found with a similar length to the tig02 and tig03. The tig04 is therefor likely a repeat as canu specified.
- 
-The quality assessment of these was performed using quast and mummerplot. For further information about quality turn to Quality assessment.
+In the paper (2) 2 contigs were found with a similar length to the tig02 and tig03. The tig00000004 is therefor likely a repeat as canu specified.
 
+The report file contains a lot of information of how the assembly was performed. The k-mers information can be acessed and occurence as well as how unique they were is shown. The numer of reads that had overlaps was 21202 and a larger fraction of reads (194074) did not overlap. For making a good assembly we would prefer the reads to overlap because this increase the security of the prediction in aspecially repetetive regions. Of the reads that didn't overlap 5575 reads were trimmed away by canu trimming tool. From the 5' end 2090 reads were removed and from 3' end 2799 reads were removed after first trimming.
+
+There is also an outputfile called tiginfo where the tigs detected are specified. They are marked either as a contig or as unassembled. Here the three 3 contigs are descibed and that one of them is suggested to be a repeat. 
+
+The quality assessment of these was performed using quast and mummerplot. For further information about quality turn to Quality assessment.
 
 ## Questions
 What information can you get from the plots and reports given by the assembler? 
+From the reports information of the job performed by canu can be detected. One can acess different steps of the process such as when canu performs correction, when it finds overlaps, k-mers, performs the trimming and finally make the assembly. More specifically one can see the occurence of the k-mers in the sequences analysed as well as the length of contigs, sequences and k-mers.
 
 What intermediate steps generate informative output about the assembly? 
 
