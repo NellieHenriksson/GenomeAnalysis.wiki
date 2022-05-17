@@ -9,17 +9,16 @@ The script assembly.sh has been used for this part. For the job the genomesize w
 
 # Results and discussion
 The output from the assembly is contigs. In total 3 contigs were produced with length and nuber of reads as follows:
-> tig00000002 len=45038 reads=23
+> tig00000002 len=45038 reads=23. Coverage = 13.8
 
-> tig00000003 len=2561111 reads=3532. 
+> tig00000003 len=2561111 reads=3532. Coverage = 21.46
 
 > tig00000004 len=16137 reads=1 - this one is suggested to be a repeat by the software.
 
-In the paper (2) 2 contigs were found with a similar length to the tig02 and tig03. The tig00000004 is therefor likely a repeat as canu specified.
+In the paper (2) 2 contigs were found with a similar length to the tig02 and tig03. The tig00000004 is therefor likely a repeat as canu specified. 
+Since contigs are sets of overlapping segment it is good that 2 contigs were detected not only because this is similar to what was found in the study. The other reason being that we want the genome to be covered by as few long contigs as possible, an ideal case would be that 1 contig represents the whole chromosome (3). 
 
-The report file contains a lot of information of how the assembly was performed. The k-mers information can be acessed and occurence as well as how unique they were is shown. The numer of reads that had overlaps was 21202 and a larger fraction of reads (194074) did not overlap. For making a good assembly we would prefer the reads to overlap because this increase the security of the prediction in aspecially repetetive regions. Of the reads that didn't overlap 5575 reads were trimmed away by canu trimming tool. From the 5' end 2090 reads were removed and from 3' end 2799 reads were removed after first trimming.
-
-There is also an outputfile called tiginfo where the tigs detected are specified. They are marked either as a contig or as unassembled. Here the three 3 contigs are descibed and that one of them is suggested to be a repeat. 
+The report file contains a lot of information of how the assembly was performed. The k-mers information can be acessed and occurence as well as how unique they were is shown. The numer of reads that had overlaps was 21202 and a larger fraction of reads (194074) did not overlap. For making a good assembly we would prefer the reads to overlap because this increase the security of the prediction in aspecially repetetive regions. Of the reads that didn't overlap 5575 reads were trimmed away by canu trimming tool. From the 5' end 2090 reads were removed and from 3' end 2799 reads were removed after first trimming. There is also an outputfile called tiginfo where the tigs detected are specified. They are marked either as a contig or as unassembled. Here the three 3 contigs are descibed and that one of them is suggested to be a repeat. The coverage (how many time sequences that cover the contig) of the longest contig was 21.46, which compared to the coverage in the study which was closer to 500 seems low. That the coverage in my results are lower is something to take into consideration when interpreting the results because a higher coverage increase the reliability in the basecalls and thereby the results.
 
 The quality assessment of these was performed using quast and mummerplot. For further information about quality turn to Quality assessment.
 
@@ -37,15 +36,15 @@ In the study they obtained two contigs when polished. They were of the length 2�
 
 What is the difference between contig and unitig? 
 
-Contigs are continuous sequences without gaps in them. They can consist of several unitigs. A unitig is a subset of fragments which overlap in a unique way. (3)  
+Contigs are continuous sequences without gaps in them. They can consist of several unitigs. A unitig is a subset of fragments which overlap in a unique way. (4)  
 
 What is the difference between contig and scaffold? 
 
-Contigs are made into scaffolds and scaffolds are thereby longer stretches of DNA where the contigs has been ordered. (4)
+Contigs are made into scaffolds and scaffolds are thereby longer stretches of DNA where the contigs has been ordered. (3)
 
 What are the k-mers? What k-mers whould you use? Wht are the problems and benefits of choosing a small k-mer? And a big k-mer? 
 
-K-mers are substring of a length (k) in the sequence data. The K-mers are used for creating overlap graphs. The K specifies the length of the k-mer and is to be chosen with regard to what assembly one is doing. For example If the K-mer is short it allows detection of overlaps with a higher chance because it is more likely to match at more places along the sequence. However, this benefit can also be problematic because it may not be specific enough and thus match at more places than intended. If there are many repeats in the sequence it may match several times. In contrast to the short k-mer, a long k-mer may not identify the overlaps that are actually valid as a consequence of the k-mer being too specific. However, the benefit here is that the k-mer will only detect overlaps of interest and not match just by chance. (4)  
+K-mers are substring of a length (k) in the sequence data. The K-mers are used for creating overlap graphs. The K specifies the length of the k-mer and is to be chosen with regard to what assembly one is doing. For example If the K-mer is short it allows detection of overlaps with a higher chance because it is more likely to match at more places along the sequence. However, this benefit can also be problematic because it may not be specific enough and thus match at more places than intended. If there are many repeats in the sequence it may match several times. In contrast to the short k-mer, a long k-mer may not identify the overlaps that are actually valid as a consequence of the k-mer being too specific. However, the benefit here is that the k-mer will only detect overlaps of interest and not match just by chance. (3)  
 
 Some assemblers can include a read correction step before doing the assembly. What is this step doing? 
 
@@ -65,9 +64,10 @@ No
 
 (2) Christel, Stephan, Malte Herold, Sören Bellenberg, Mohamed El Hajjami, Antoine Buetti-Dinh, Igor V. Pivkin, Wolfgang Sand, Paul Wilmes, Ansgar Poetsch, och Mark Dopson. ”Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT”. Applied and Environmental Microbiology 84, nr 3 (17 januari 2018): e02091-17. https://doi.org/10.1128/AEM.02091-17.
 
-(3) [PacBio_Hybrid_Assembly_Practical.pdf](https://github.com/NellieHenriksson/GenomeAnalysis/files/8443189/PacBio_Hybrid_Assembly_Practical.pdf)
+(3) Lecture 220329_Assembly1_Lisa, Lisa Klasson, 2022-03-29
 
-(4) Lecture 220329_Assembly1_Lisa, Lisa Klasson, 2022-03-29
+(4) [PacBio_Hybrid_Assembly_Practical.pdf](https://github.com/NellieHenriksson/GenomeAnalysis/files/8443189/PacBio_Hybrid_Assembly_Practical.pdf)
+
 
 (5) cooplab. ”Our Paper: Assemblathon 2 and Pizza”. Haldane’s Sieve (blog), 28 januari 2013. https://haldanessieve.org/2013/01/28/our-paper-making-pizzas-and-genome-assemblies/.
 
