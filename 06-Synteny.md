@@ -16,6 +16,8 @@ The figure below, figure 2, was provided using artemis. This was used to analyse
 ![act](https://user-images.githubusercontent.com/98015150/165523234-f93401bc-65c8-40d5-8add-0464f6ecd706.png)
 Figure 2
 
+To summarize 
+
 ## Questions
 How relevant is the output format that you choose? 
 
