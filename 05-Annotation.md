@@ -30,7 +30,7 @@ Several of the genes that were asigned hypothetical proteins has now been detect
 
 # Extra: Annotation using EggNOG-mapper
 ## Method
-An online version of EggNOG-mapper has been used for functional annotation. It was run specifying genomic data and sending in the feature file (output of annotation in prokka), the rest was ran using default values.
+An online version of EggNOG-mapper has been used for functional annotation. It was run specifying genomic data and sending in the feature file (output of annotation in prokka), the rest was ran using default values. 
 
 ## Results and discussion
 The output is stored as a csv file in code chapter. 
