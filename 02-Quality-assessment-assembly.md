@@ -47,7 +47,6 @@ Why do you think your assembly is better/worse than the public one?
 
 In the study the assembly was given at a sequencing facility using HGAP3 and consensus correction. HGAP3 is a PacBio assembly pipeline which performs shogun metagenomics methods to then make assemblies of sequences. In the method DNA methylation is incorpreted which increase the accuracy of the method (4). Other then using another method which could influence the results, they use consensus correction using another tool. The different methods will influence the results and the extent of their analysis will most certainly increase the quality of their results compared to the methods I’ve chosen.   
 
-When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genome. Is this expected? Does that mean your assembly is bad? Why? 
 
 
 ***
