@@ -16,7 +16,7 @@ The resulting files were index files which bwa itself used for futher mapping an
 
 ## Questions
 What percentage of your reads map back to your contigs? Why do you think that is?
-I have 5 different files, 2 of them represent the cultures with mineral condition and 3 represent the cultures with continious condition. The continious culture files have reads that map back well to the contigs. The percentage is 99.53%, 99.56% and 99.73%. The percentage of reads from the mineral culturing mapping back to the contigs are 69.62% and 71.96%. 
+I have 5 different files, 2 of them represent the cultures with mineral condition and 3 represent the cultures with continious condition. The continious culture files have reads that map back well to the contigs. The percentage is 99.53%, 99.56% and 99.73%. The percentage of reads from the mineral culturing mapping back to the contigs are 69.62% and 71.96%. A reason for the difference in percentage that map back could have to do with the quality of the reads. Probably the mineral
 
 What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects? 
 The reason could be that there are isoforms and spliced alignment makes it difficult to get a good alignment. The alignment can also be affected if the coverage is higher at the 3' end of the sample. Hence, the coverage is not even. (3)
@@ -26,6 +26,7 @@ How many reads do not map to genes? What does that mean? How does that relate to
 What do you interpret from your read coverage differences across the genome? 
 
 Do you see big differences between replicates? 
+The diff
 
 
 ***
