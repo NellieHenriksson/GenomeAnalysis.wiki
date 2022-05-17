@@ -15,12 +15,15 @@ The reults were 12 files. gff and gbk file which contained the features but in d
 * tRNA: 48
 * tmRNA: 1
 
+The results found are similar to what was presented in the article. My results show slightly more genes and CDS. In the study the RNA reads were prepared by removing rRNA reads before they were sequenced .It can be seen in the results above that the number of rRNA is very low which is a indication that the removal of these prior to sequencing worked well. Prokka found one CRISPR, the same as in the study.
+
 The faa file contained the protein sequence which were present in the annotation and an ffn file containing the nucleotide sequences of the annotation was also provided. The tsv filed contained gene id's and CDS with corresponding description. Many of the descriptions stated "hypotheical protein".
 
 A selection from the features found follows
 * One tmRNA was found on the ssrA gene. the tmRNA is a transfer messenger RNA.
 * CDS on position 843:2048 is an L-methionine gamma-lyase which was found by prodigal in prokka. It was found to be similar to a sequence in UniprotKB called P13254.
 * A nitrogen regulatory protein P-II 1 was revield on the gene glnB_1 position 6111:6449 which is an example of what can be of interest in metabolic studies as the study by Christel et al. 2017 when one is interested in the environment adaption of a prokaryote. 
+
 
 # Extra: Annotation refinement using prokka with reference
 ## Method
@@ -34,7 +37,7 @@ An online version of EggNOG-mapper has been used for functional annotation. It w
 
 ## Results and discussion
 The output is stored as a csv file in code chapter. 
-The results gave a lot of information about the function of each gene. Description as well as COG categories was provided for all. As compared to the prokka annotation without a reference there are less hypothetical proteins detected and more detceted functions.  
+The results gave a lot of information about the function of each gene. Description as well as COG categories was provided for all. As compared to the prokka annotation without a reference there are less hypothetical proteins detected and more detceted functions. My thought is that this could be because EggNOGmapper uses the output of prokka as input. 
 
 ## Questions
 What types of features are detected by the software? Which ones are more reliable a priori?  
