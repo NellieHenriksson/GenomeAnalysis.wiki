@@ -69,14 +69,13 @@ The results obtained regarding the gene expression of the flim gene is somewhat 
 
 ## Questions
 How do the different samples and replicates cluster together? 
+I never made a PCA plot. However, I would expect the replicates to cluster together by culture. So that the two replicates of the mineral culture would be clustered together and that the replicates from the continious culture would be clustered together. I expect this because the gene expression depend on the environment of which they are cultured. For example it could be seen that gene expression was more upregulated for mineral culture as compared to continious and this would probably seperate continious- from mineral- culture replicates in a PCA plot.
 
 What effect and implications has the p-value selection in the expression results? 
 
 The p-value determines the false positive rate (4). If I lower the p-value I increase how significant the expression of genes has to differentiate between the continious culture and the mineral culture. In other words I allow fewer false positives. Therfor when the pvalue decrease the number of hits will to decrease. 
 
-What is the q-value and how does it differ from the p-value? 
-
-Which one should you use to determine if the result is statistically significant? 
+What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant? 
 The q-value is a natural Bayesian analogue to the p-value and serves as a way of error testing a result, also described as a value which measures the strength of an observation as compared to the p value (5). I would use the p-value to determine the statistical significance since it either confirms or reject the nullhypothesis.
  
 Do you need a normalization step? What would you normalize against? Does DESeq do it? 
@@ -97,7 +96,6 @@ A lower p value increase the significance of the result.
 (3) Christel, Stephan, Malte Herold, Sören Bellenberg, Mohamed El Hajjami, Antoine Buetti-Dinh, Igor V. Pivkin, Wolfgang Sand, Paul Wilmes, Ansgar Poetsch, och Mark Dopson. ”Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT”. Applied and Environmental Microbiology 84, nr 3 (17 januari 2018): e02091-17. https://doi.org/10.1128/AEM.02091-17.
 
 (4)Jafari, Mohieddin, och Naser Ansari-Pour. ”Why, When and How to Adjust Your P Values?” Cell Journal 20, nr 4 (januari 2019): 604–7. https://doi.org/10.22074/cellj.2019.5992.
-
 
 (5) Storey, John D. ”The positive false discovery rate: a Bayesian interpretation and the q-value”. The Annals of Statistics 31, nr 6 (december 2003): 2013–35. https://doi.org/10.1214/aos/1074290335.
 
