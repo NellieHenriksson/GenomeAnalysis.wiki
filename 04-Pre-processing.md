@@ -6,8 +6,6 @@ The results was better quality of the reads were the tails of the reads improved
 
 ## Questions
 
-How many reads have been discarded after trimming? 
-
 How can this affect your future analysis and results? 
 
 When trimming the raw reads to receive higher quality of the reads, some reads will of course be lost. This can cause that the library of reads doesn’t fully represent the gene expressions. Some reads which aren’t highly expressed will not be represented in the data and can be discarded in the believe that they were caused by noise. Discarding reads can cause that the differential expression doesn’t represent the reality. This since the counts will not represent the true values but rather the reads with quality over the specified threshold (Q20). The good things about trimming is that the quality is improved and this will be beneficial when mapping because low quality reads may map incorrectly and bias the result. (3)  
