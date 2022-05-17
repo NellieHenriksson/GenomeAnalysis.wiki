@@ -32,7 +32,7 @@ The text file which stores sequences and the quality scores of them. The quality
 
 How is the quality of the data stored in the FASTQ files? How are paired reads identified? 
 
-The quality is stored after the sequence itself. The row after the +. It is stored as ASCII characters. Each ASCII is a specific code which corresponds to a Q-score. The ASCII code can for example appear as a letter in the FASTQ file.  
+The quality is stored after the sequence itself. The row after the +. It is stored as ASCII characters. Each ASCII is a specific code which corresponds to a Q-score. The ASCII code can for example appear as a letter in the FASTQ file. (2) 
 
 Paired reads can be identified if the same ID appears in the files, one being the forward reads and one the reversed read (read 2). 
 
@@ -42,11 +42,13 @@ The raw RNA reads need trimming because they have positions which don’t meet t
 
 What can generate the issues you observe in your data? Can these cause any problems during subsequent analysis? 
 
-One reason that the quality drop at the end of the read, as visible in the FASTQC produced diagram is due to phasing. This is a problem especially for Illumina. Illumina processes the high quality reads first and incorporate one cell at a time. Over time some molecules may be sequenced at the same time which causes these to be out of sync, resulting in a reduced signal as well as quality score. In other words, the molecules sequenced are out of phase. (2)
+One reason that the quality drop at the end of the read, as visible in the FASTQC produced diagram is due to phasing. This is a problem especially for Illumina. Illumina processes the high quality reads first and incorporate one cell at a time. Over time some molecules may be sequenced at the same time which causes these to be out of sync, resulting in a reduced signal as well as quality score. In other words, the molecules sequenced are out of phase. (3)
 
 
 ***
 # References
 (1) ”Babraham Bioinformatics - FastQC A Quality Control tool for High Throughput Sequence Data”. Åtkomstdatum 07 april 2022. https://www.bioinformatics.babraham.ac.uk/projects/fastqc/.
 
-(2) Lecture 220330_Assembly2_Lisa-3, Lisa Klasson, 2022-03-30
+(2) ”FASTQ files explained”. Åtkomstdatum 17 maj 2022. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html.
+
+(3) Lecture 220330_Assembly2_Lisa-3, Lisa Klasson, 2022-03-30
