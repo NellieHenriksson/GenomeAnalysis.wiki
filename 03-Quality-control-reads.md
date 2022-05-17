@@ -38,7 +38,7 @@ Paired reads can be identified if the same ID appears twice in the same file, on
 
 How is the quality of your data? 
 
-The raw RNA reads need trimming because they have positions which don’t meet the quality criteria. This was analysed using FastQC where some positions overlapped the red area. However, after being trimmed using trimmomatic the quality of the reads is good. 
+The raw RNA reads need trimming because they have positions which don’t meet the quality criteria. This was analysed using FastQC where some positions overlapped the red area. However, after being trimmed using trimmomatic the quality of the reads is good. Over all the GC content of the reads is good according to the fastqc reports, at least after trimming. 
 
 What can generate the issues you observe in your data? Can these cause any problems during subsequent analysis? 
 
