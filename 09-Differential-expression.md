@@ -19,7 +19,7 @@ Table 1
 
 ![2022 05 12_table](https://user-images.githubusercontent.com/98015150/168078443-7cd78bcf-d205-4f6c-84d6-030dec6136f3.jpg)
 
-In the table below the log fold change (LFC) show that the quantiy of gene expression for the mineral group compared to the continous group is upregulated for 15% (385) of the genes, as is it downregulated for 15% (378) of the genes too. It is shown that for 50 genes the read counts were to low. There are no outliers. There were 763 adjusted p values less than 0.1. 
+In the table below the log fold change (LFC) show that the quantiy of gene expression for the mineral group compared to the continous group is upregulated for 15% (385) of the genes, as is it downregulated for 15% (378) of the genes too. It is shown that for 50 genes the read counts were too low. There are no outliers. There were 763 adjusted p values less than 0.1. 
 
 Table 2
 
@@ -69,7 +69,7 @@ Figure 6.
 The results obtained regarding the gene expression of the flim gene is somewhat diverse for the continious group. Figure 6 shows that one of the files representing the continious group has over 200 reads mapping back to it, similar to the results for the mineral culture. The two remaining dots representing the continious group is remarkably different and the count of reads is less than 150. In the study the flim gene was not found together with the rest of the genes involved in flagellar motility system, instead it was detected at a different region on the chromosome (3). 
 
 # Summary 
-I found the over all log2fold change to be higher for the mineral replicates compared to the continious ones. Meaning that genexpression was more upregulated for the mineral culture as compared to the continuous condition. Of the few genes that I investigated more closely using plot count I found the biofilm formation and ferric uptake regulation protein to show the best results. The gene associated with biofilm formation, chemotaxis and mobility was higher expressed for the mineral replicates. I found fur to be higher expressed in the continous replicates which agrees well with what was revealed in the study about the continous group showing higher expression of oxidative stress respons. 
+I found the over all log2fold change to be higher for the mineral replicates compared to the continious ones. Meaning that genexpression was more upregulated for L. ferriphilium grown in a environment wich in chalcopyrite as compared to the continuous condition of ferrous iron. Of the few genes that I investigated more closely using plot count I found the biofilm formation and ferric uptake regulation protein to show the best results. The gene c-di-GMP associated with biofilm formation, chemotaxis and mobility was higher expressed for the mineral replicates. I found fur to be higher expressed in the continuous replicates which agrees well with what was revealed in the study about the continuous group showing higher expression of oxidative stress respons. 
 
 ## Questions
 How do the different samples and replicates cluster together? 
