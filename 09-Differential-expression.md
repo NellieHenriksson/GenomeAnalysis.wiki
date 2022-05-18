@@ -16,11 +16,13 @@ To visualize the results I have used MAplot. It's a function available ind DEseq
 The table below shows a part of the results from the differential expression analysis. For each gene id the quantiy of change in gene expression between the two cultures are shown. To the right the pvalue as well as adjusted p value is specified for both. The p values can be used to investigate how statistically significant the result is.
 
 Table 1
+
 ![2022 05 12_table](https://user-images.githubusercontent.com/98015150/168078443-7cd78bcf-d205-4f6c-84d6-030dec6136f3.jpg)
 
 In the table below the log fold change (LFC) show that the quantiy of gene expression for the mineral group compared to the continous group is upregulated for 15% (385) of the genes, as is it downregulated for 15% (378) of the genes too. It is shown that for 50 genes the read counts were to low. There are no outliers. There were 763 adjusted p values less than 0.1. 
 
 Table 2
+
 ![2022 05 12_pvalue0 1](https://user-images.githubusercontent.com/98015150/168078241-d58c3b8e-bc18-421c-8c6b-2418f8313c68.jpg)
 
 From the above, one can conclude that there are for sure differences in gene expression between L.ferriphilium exposed to ferrous iron compared to chalcopyrite in their surroundings.
