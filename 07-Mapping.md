@@ -21,9 +21,13 @@ I have 5 different files, 2 of them represent the cultures with mineral conditio
 What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects? 
 The reason could be that there are isoforms and spliced alignment makes it difficult to get a good alignment. The alignment can also be affected if the coverage is higher at the 3' end of the sample. Hence, the coverage is not even. (3)
 
-How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping? 
+How many reads do not map to genes? What does it mean that reads don't map back to genes? How does that relate to the type of sequencing data you are mapping? 
+
+Of the continious replicates 0.47%, 0.44% and 0.27% of the different replicates do not map to the genome. For the mineral replicates the amount that don't map back is 30.38% and 28.04% respectivly. There is a clear difference between the two cultures. The reason could be that the RNA reads from the mineral culture is of poorer quality as a result of the laboratory work and the way they were cultured. If both of the culture groups had trouble with mapping I would expect that the problem would be due to the reference, for example low quality regions, complex regions and repetetive sequences. Sequencing errors as well as mutation can cause reads to map back to the wrong position of the reference or not map back at all. (4, 5)  
 
 What do you interpret from your read coverage differences across the genome? 
+
+The reason that the read coverage can differ across the genome is due to the variation in it including regions with repeats, non coding DNA etc. which complicates the task of mapping the reads to the correct positions on the reference. There are several possibilities for what can cause poor read coverage such as the quality of the RNA samples, homologous regions, regions with low complexity, regions of hypervariability and fincally gc content. (4) For this project I would expect repetetive sequences to be a larger problem than GC content for example since the later has been investigated to be okey.
 
 Do you see big differences between replicates? 
 The differences observed is that a larger percentage of the continious culture map back to the reference. As discussed earlier this can be a consequence of having reads with less quality for the mineral samples as compared to the continious samples. 
@@ -35,4 +39,10 @@ The differences observed is that a larger percentage of the continious culture m
 (2) ”bwa.1”. Recieve date 19 april 2022. http://bio-bwa.sourceforge.net/bwa.shtml#2.
 
 (3) Lecture RNA-seqMapping_DEanalysis_El.2022, Elina Immonen 2022-04-28
+
+(4) ”Sequencing Coverage and Throughput - SE”. Åtkomstdatum 18 maj 2022. //www.thermofisher.com/uk/en/home/life-science/sequencing/sequencing-learning-center/next-generation-sequencing-information/ngs-basics/importance-coverage-throughput.html.
+
+(5) Li, Heng, Jue Ruan, och Richard Durbin. ”Mapping short DNA sequencing reads and calling variants using mapping quality scores”. Genome Research 18, nr 11 (november 2008): 1851–58. https://doi.org/10.1101/gr.078212.108.
+
+
 
