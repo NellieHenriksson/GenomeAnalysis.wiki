@@ -66,6 +66,9 @@ Figure 6.
 
 The results obtained regarding the gene expression of the flim gene is somewhat diverse for the continious group. Figure 6 shows that one of the files representing the continious group has over 200 reads mapping back to it, similar to the results for the mineral culture. The two remaining dots representing the continious group is remarkably different and the count of reads is less than 150. In the study the flim gene was not found together with the rest of the genes involved in flagellar motility system, instead it was detected at a different region on the chromosome (3). 
 
+# Summary 
+I found the over all log2fold change to be higher for the mineral replicates compared to the continious ones. Meaning that genexpression was more upregulated for the mineral culture as compared to the continuous condition. I found that the 
+
 ## Questions
 How do the different samples and replicates cluster together? 
 
