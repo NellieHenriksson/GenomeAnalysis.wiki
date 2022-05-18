@@ -38,7 +38,7 @@ An online version of EggNOG-mapper has been used for functional annotation. It w
 The output is stored as a csv file in code chapter. 
 The results gave a lot of information about the function of each gene. Description as well as COG categories was provided for all. As compared to the prokka annotation without a reference there are less hypothetical proteins detected and more detceted functions. My thought is that this could be because EggNOGmapper uses the output of prokka as input. 
 
-EggNOG-mapper found 1878 genes. This was fewer than prokka found but similar to the results of the study. The outputflies from EggNOG-mapper can be found in "code" under annotation.
+EggNOG-mapper found 1878 genes. This was fewer than prokka found but similar to the results of the study. The outputflies from EggNOG-mapper can be found in "code" under annotation/EggNOG-mapper. The files contain the COG values for the geneprediction as well as a feature file and further information about which orthologs were used for the annotation. 
 
 ## Questions
 What types of features are detected by the software? Which ones are more reliable a priori?  
@@ -47,7 +47,7 @@ Prokka detects CDS, tRNA, tmRNA, rRNA and CRISPR as seen in the results above. I
 
 How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ? 
 
-I detected 1 CRISPR repeat as did they in the study. I detected 2624 coding sequences and in the study they detected 1 846 coding sequences with a function, EGGnog-mapper got 1878 hits which is closer to the study. The number of genes detected using prokka was 2679 as compared with the study that detected 2 541 it is a few more but similar. 
+I detected 1 CRISPR repeat as did they in the study. I detected 2624 coding sequences and in the study they detected 1 846 coding sequences with a function, EGGnog-mapper got 1878 hits which is closer to the study. The number of genes detected using prokka was 2679 as compared with the study that detected 2 541 it is a few more but similar. Prokka identified the same nr of rRNA, tRNA and tmRNA as the study; 6/48/1.
 
 Why is it more difficult to do the functional annotation in eukaryotic genomes? 
 
