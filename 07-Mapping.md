@@ -12,7 +12,8 @@ I constructed two scripts to perform the mapping. The first was a script for con
 Samtools flagstat was used to see how large percentage of the reads that mapped back to the contigs. 
 
 # Results and discussion
-The resulting files were index files which bwa itself used for futher mapping and produced 5 files in bam format containing aligments for the reads back to the contigs respectivly. The bam files are compressed sam files which take yp less space than the sam files. The results produced are further analysed when the reads for each gene is counted, this is done in analysis 08 read counting.
+The resulting files were index files which bwa itself used for futher mapping and produced 5 files in bam format containing aligments for the reads back to the contigs respectivly. The bam files are compressed sam files which take yp less space than the sam files. The percentage of reads that map to the contigs were 99.53%, 99.56% and 99.73% for the continuous culture and 69.62% and 71.96% for the mineral culture (dicussed in Questions below). The results produced are further analysed when the reads for each gene is counted, this is done in analysis 08 read counting.
+ 
 
 ## Questions
 What percentage of your reads map back to your contigs? Why do you think that is?
